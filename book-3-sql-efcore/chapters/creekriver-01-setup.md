@@ -6,7 +6,7 @@ In this project we will build an API for the reservations website of Creek River
 1. Inside the `CreekRiver` directory, run `dotnet new gitignore`
 1. Just like with Honey Rae's, the scaffolded `Program.cs` comes with `builder.Services.AddOpenApi();` and `app.MapOpenApi();`, which only serve a raw OpenAPI JSON document, no browsable UI. Restore Swashbuckle the same way you did back when you first set up Honey Rae's:
     ``` bash
-    dotnet add package Swashbuckle.AspNetCore
+    dotnet add package Swashbuckle.AspNetCore --version 10.2.3
     ```
     Then replace `builder.Services.AddOpenApi();` with:
     ``` csharp

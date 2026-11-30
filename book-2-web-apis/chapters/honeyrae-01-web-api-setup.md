@@ -81,7 +81,7 @@ All of the code above is setting up the application to be ready to serve as a we
 
 1. In your terminal, in the project directory, run:
     ``` bash
-    dotnet add package Swashbuckle.AspNetCore
+    dotnet add package Swashbuckle.AspNetCore --version 10.2.3
     ```
 1. Replace `builder.Services.AddOpenApi();` with:
     ``` csharp

@@ -12,5 +12,5 @@ In this exercise you will install two important applications, the PostgreSQL ser
 
 Run this command in your terminal:
 ``` bash
-dotnet tool install --global dotnet-ef --framework net10.0
+dotnet tool install --global dotnet-ef --version 10.*
 ```

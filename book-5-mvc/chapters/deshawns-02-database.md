@@ -119,10 +119,6 @@ These are the same two statements you added to Creek River. The second one makes
 ## Creating the database
 > :bulb: Make sure the app isn't currently running before you run a `dotnet ef` command. Stop the debugger first. These commands need to build your project themselves, and they can fail with a strange, hard-to-diagnose error if the compiled output is still locked by an app that's already running.
 
-1. Make sure your global EF Core tools are up to date. The `dotnet-ef` tool's version is tracked separately from the SDK, so if you installed it for an older version of EF Core, every `dotnet ef` command will warn you that the tools are older than the runtime:
-    ``` bash
-    dotnet tool update --global dotnet-ef
-    ```
 1. Run the following in the main project directory:
     ``` bash
     dotnet ef migrations add InitialCreate

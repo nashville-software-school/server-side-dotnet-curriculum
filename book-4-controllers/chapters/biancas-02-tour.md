@@ -49,7 +49,7 @@ This class has a number of _attributes_ on it and on the methods that you haven'
 1. You've already seen `BikeDTO` and the rest of this project's DTOs back in book 2 and book 3, they work exactly the same way here. `Select` projects each `Bike` entity into its `BikeDTO`, giving you full control over the exact shape of the JSON response.
 
 ## 🔍 Additional Materials
-1. [ControllerBase class](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.mvc.controllerbase?view=aspnetcore-8.0)
-1. [ApiController Attribute](https://learn.microsoft.com/en-us/aspnet/core/web-api/?view=aspnetcore-8.0#apicontroller-attribute-1)
+1. [ControllerBase class](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.mvc.controllerbase?view=aspnetcore-10.0)
+1. [ApiController Attribute](https://learn.microsoft.com/en-us/aspnet/core/web-api/?view=aspnetcore-10.0#apicontroller-attribute-1)
 
 Up Next: [Bianca's Tour II: Auth](./biancas-03-auth.md)

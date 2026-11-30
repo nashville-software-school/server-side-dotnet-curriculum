@@ -126,6 +126,6 @@ We need to subtract `1` from the user's answer (if they chose option `3`, that w
 ## 🔍 Additional Materials
 1. [Default values for C# types](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/default-values)
 1. [Type Safety](https://en.wikipedia.org/wiki/Type_safety)
-1. [`List<T>` Microsoft docs](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-8.0)
+1. [`List<T>` Microsoft docs](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-10.0)
 
 Up Next: [Handling Lists with Linq](./loop-06-thrown-for-a-loop-linq.md)

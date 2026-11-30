@@ -36,7 +36,7 @@ We could implement code to do this on our own. But someone else already did, whe
 ## Setup
 1. Install AutoMapper (run this command in the same directory as the `csproj` file for Creek River Campground):
     ``` bash
-    dotnet add package AutoMapper
+    dotnet add package AutoMapper --version 17.0.0
     ```
 1. Create an `AutoMapperProfiles.cs` file in the main project directory, and add the following code:
 
@@ -67,8 +67,13 @@ We could implement code to do this on our own. But someone else already did, whe
     using AutoMapper;
 
     // Configure AutoMapper
-    builder.Services.AddAutoMapper(typeof(AutoMapperProfiles));
+    builder.Services.AddAutoMapper(cfg => { }, typeof(AutoMapperProfiles));
     ```
+
+    > :bulb: The empty `cfg => { }` is where AutoMapper's own configuration options go. You don't need any for this exercise, but AutoMapper requires the argument. Starting with version 15, AutoMapper is commercial software. Educational use qualifies for its free Community license, and nothing in AutoMapper stops working without a license key, but the first time one of your endpoints uses the mapper, you will see a warning in the terminal saying you don't have a valid license key. You can safely ignore it. If you'd rather not see it, add this line to `Program.cs` before `var app = builder.Build();`:
+    > ```csharp
+    > builder.Logging.AddFilter("LuckyPennySoftware.AutoMapper.License", LogLevel.None);
+    > ```
 
 1. Inject the mapper into the minimal API endpoints, and use AutoMapper's QueryableExtensions to map from the model to the DTO.
     * The `AutoMapper.QueryableExtensions` library gives us access to the `ProjectTo<T>` extension method, so that we can map an object to the target type `T` as part of our Linq query.

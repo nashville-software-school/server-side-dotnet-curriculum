@@ -30,6 +30,6 @@ Update your app and then test this feature to see that you get a different, avai
 
 ## 🔍 Additional Materials
 
-[.NET Random class](https://learn.microsoft.com/en-us/dotnet/api/system.random?view=net-8.0)
+[.NET Random class](https://learn.microsoft.com/en-us/dotnet/api/system.random?view=net-10.0)
 
 Up Next: [Searching for Sunlight](./extravert-05-search.md)
