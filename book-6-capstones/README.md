@@ -13,8 +13,8 @@
 
 ## Deploying Your Applications
 
-The following chapters will walk you through how to deploy your client applications and API applications.
+The following exercise explains what it takes to deploy your client and API applications, and points you to documentation for choosing a platform and deploying on your own.
 
 | # | ⛅️ Deployment  |
 |--|--|
-| 1 | [Digital Ocean Deploy](./chapters/deployment-digital-ocean.md) |
+| 1 | [Deploying Your Application](./chapters/deployment-01-deploying-your-app.md) |
