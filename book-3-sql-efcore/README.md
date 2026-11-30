@@ -18,8 +18,8 @@ Before diving in, it helps to know the order a SQL query actually executes in �
 
 | # |⚡ SQL Bolt|🎵📚 Music History & Poems By Kids|🍯💻 Honey Rae's API|
 |:-:|-|-|-|
-|1|[SELECT queries 101](https://sqlbolt.com/lesson/select_queries_introduction)|:elephant: [Creating a PostgreSQL database using pgAdmin](./chapters/music-history-01-setup.md)|[Creating a database for Honey Rae's API](./chapters/honeyrae-01-database.md)|
-|2|[Queries with constraints (Pt. 1)](https://sqlbolt.com/lesson/select_queries_with_constraints)|:headphones: [Music History Practice Queries](./chapters/music-history-02-practice.md)|[Using Npgsql to make our first query](./chapters/honeyrae-02-npgsql.md)|
+|1|[SELECT queries 101](https://sqlbolt.com/lesson/select_queries_introduction)|:elephant: [Creating a PostgreSQL database using pgAdmin](./chapters/musichistory-01-setup.md)|[Creating a database for Honey Rae's API](./chapters/honeyrae-01-database.md)|
+|2|[Queries with constraints (Pt. 1)](https://sqlbolt.com/lesson/select_queries_with_constraints)|:headphones: [Music History Practice Queries](./chapters/musichistory-02-practice.md)|[Using Npgsql to make our first query](./chapters/honeyrae-02-npgsql.md)|
 |3|[Queries with constraints (Pt. 2)](https://sqlbolt.com/lesson/select_queries_with_constraints_pt_2)|:page_with_curl: [Using SQL scripts to create databases](./chapters/poki-01-setup.md)|[Getting related data](./chapters/honeyrae-03-related-data.md)|
 |4|[Filtering and sorting Query results](https://sqlbolt.com/lesson/filtering_sorting_query_results)|:black_nib: [Poems By Kids](./chapters/poki-02-practice.md)|[Inserting and Updating rows](./chapters/honeyrae-04-create.md)|
 |5|[Review: Simple SELECT Queries](https://sqlbolt.com/lesson/select_queries_review)||[Deleting a row](./chapters/honeyrae-05-delete.md)|

@@ -8,7 +8,7 @@ In this self-assessment, you will be working on a console application named "Bra
 
 > 🧨 At any point during development, you can run the `dotnet test` command in your terminal to run the suite of tests for this program and see how you're doing.
 >
-> Getting a "framework not found" error from `dotnet test` or the debugger? See [Missing .NET Runtime](./MISSING_DOTNET_RUNTIME.md).
+> Getting a "framework not found" error from `dotnet test` or the debugger? See [Missing .NET Runtime](./resource-12-missing-dotnet-runtime.md).
 
 ### Create the Project
 1. Click the Start Self-Assessment button in the Learning Platform.

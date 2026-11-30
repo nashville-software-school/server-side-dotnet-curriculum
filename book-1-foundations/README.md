@@ -56,7 +56,7 @@ Work you way down through these lessons, one at a time:
 
 | Issue | Resolution |
 |---|---|
-| `dotnet test` or the debugger fails with a "framework not found" error | [Missing .NET Runtime](./chapters/MISSING_DOTNET_RUNTIME.md) |
+| `dotnet test` or the debugger fails with a "framework not found" error | [Missing .NET Runtime](./chapters/resource-12-missing-dotnet-runtime.md) |
 
 ## 🔍 Additional Materials
 
