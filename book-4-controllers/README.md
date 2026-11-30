@@ -10,7 +10,6 @@ This book focuses on creating web APIs using a broader range of tools and techno
     - Authentication vs. Authorization
     - Authentication with Identity Framework and EF Core
     - Role-Based Authorization
-1. Interfaces
 1. Server-Side Data Validation
 
 ## Table of Contents
@@ -28,12 +27,12 @@ This book focuses on creating web APIs using a broader range of tools and techno
 |10|[Data Validation](./chapters/biancas-10-validation.md)<br><sub style="font-size: 0.85rem;">#data annotations</sub>|||
 |11|[Update Orders](./chapters/biancas-11-update-work-orders.md)|||
 |12|[Employees](./chapters/biancas-12-employee-roles.md)<br><sub style="font-size: 0.85rem;">#IdentityRole</sub>|||
-|13|🚗[Interfaces](https://github.com/nashville-software-school/bangazon-inc/blob/server-side-curriculum/book-1-orientation/chapters/INTERFACES_INTRO.md)|||
 
 
 |:compass: Explorer Chapters|
 |-|
 |Unit Testing|
+|:car:[Interfaces](./chapters/explorer-interfaces-01-intro.md)|
 |:car:[Generics](https://github.com/nashville-software-school/bangazon-inc/blob/server-side-curriculum/book-1-orientation/chapters/GENERICS_INTRO.md)|
 |:cat:[HttpClient](https://github.com/nashville-software-school/bangazon-inc/blob/server-side-curriculum/book-3-web-api/chapters/HTTPCLIENT.md)|
 |:bike: Owner Profile|

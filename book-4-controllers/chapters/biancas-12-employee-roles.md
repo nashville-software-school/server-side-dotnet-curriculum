@@ -240,6 +240,4 @@ This is a real tradeoff in role-based access control. Checking roles from the co
 
 The code in this chapter is complex, and you only are responsible for knowing how to use the `Authorize` attribute to protect an endpoint based on roles.
 
-This is the end of Bianca's Bike Shop. Before moving on to House Rules or Shepherd's Pies, complete the exercise below on Interfaces, an unrelated concept that is still part of this book's required work.
-
-Up Next: [Interfaces](https://github.com/nashville-software-school/bangazon-inc/blob/server-side-curriculum/book-1-orientation/chapters/INTERFACES_INTRO.md)
+This is the end of Bianca's Bike Shop. Head back to the [book 4 table of contents](../README.md) to see what's next.
