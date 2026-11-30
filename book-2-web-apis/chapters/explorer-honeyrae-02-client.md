@@ -1,5 +1,5 @@
 # Building Out the Honey Rae's Client
-Your client should already be up and running and displaying a list of service tickets, connected to your API through the proxy from the last exercise. In this exercise, we'll build out the rest of the app.
+Your client should already be up and running and displaying a list of service tickets, connected to your API through the proxy you set up in [Adding a Client to Honey Rae's API](./honeyrae-10-client-cors.md). In this exercise, we'll build out the rest of the app.
 
 ### Implement seeing a service ticket's details
 There is already a component to view a service ticket's details. Create the correct function in the `serviceTicketData` module to get one ticket from the API, and use it in a `useEffect` in the details component. 

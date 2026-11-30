@@ -4,12 +4,6 @@ You've already experienced making http requests from your browser via `fetch`. W
 
 Create a new console application called `DadJokes`. 
 
-We'll first need to install an additional package to make this work. Run the following command in your project (NOTE: This is required only if you are in a Console application. If you are in an ASP.NET project, this is not necessary):
-
-```sh
-dotnet add package Microsoft.AspNet.WebApi.Client
-```
-
 
 ## Why Make Requests on the Server?
 In a full stack web application, we know we can make requests to 3rd party APIs from our client side javascript code. So why would we instead choose to make those calls from our server side code? Some of the benefits of making Http requests server side as opposed to client side are:
