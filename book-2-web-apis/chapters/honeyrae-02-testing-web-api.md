@@ -1,6 +1,6 @@
 # Testing the Web API with Yaak
 
-In this chapter you will learn how to test endpoints in an API using Yaak and how to add an endpoint to the API.
+In this exercise you will learn how to test endpoints in an API using Yaak and how to add an endpoint to the API.
 
 # Using Yaak
 
@@ -88,7 +88,7 @@ app.MapGet("/hello", () =>
 ```
 1. Save the file, and in the debugging controls panel, hit the "Restart" button (`Ctrl+Shift+F5` if it's an option for you). 
 
-    > :bulb: Why restart? The debugger is running a specific compiled version of your app, the one that existed at the moment you started it. Editing `Program.cs` only changes the source code on disk, not that already-running process, so your new `/hello` endpoint doesn't exist yet as far as the running app is concerned. Restarting rebuilds the app from the current source and starts a fresh process with your changes included. You'll need to do this every time you change code while debugging (this is different from `dotnet watch run`, which you used earlier in this chapter and which watches for file changes and restarts automatically, without a debugger attached).
+    > :bulb: Why restart? The debugger is running a specific compiled version of your app, the one that existed at the moment you started it. Editing `Program.cs` only changes the source code on disk, not that already-running process, so your new `/hello` endpoint doesn't exist yet as far as the running app is concerned. Restarting rebuilds the app from the current source and starts a fresh process with your changes included. You'll need to do this every time you change code while debugging (this is different from `dotnet watch run`, which you used earlier in this exercise and which watches for file changes and restarts automatically, without a debugger attached).
 
 1. In Yaak, replace the `/weatherforecast` end of the address with `/hello`. Click Send again
 1. You should see the string `hello` in the response body at the bottom. 
@@ -97,7 +97,7 @@ app.MapGet("/hello", () =>
 By making a second call to `MapGet` in our program, we added another _endpoint_ to our API that is waiting for a `GET` request to `http://localhost:<port>/hello`, because we specified that url in the first argument. When the API receives that request, it will call the function that is the second argument. Whatever that function returns will be the data for the HTTP response back to the client (in this case, Yaak). The data that this function returns is just `"hello"`, so that is what is in the response body in Yaak. 
 
 ## ✍️ Reflections
-1. We introduced a number of important terms in this and the last chapters:
+1. We introduced a number of important terms in this and the last exercises:
     -  _endpoint_ - a specific url at which clients can access resources provided by the API
     - _route_ - the URL for a specific endpoint
     - _handler_ - a function that is called when a request is made to a particular endpoint's URL. This function can accept data from the HTTP request as arguments, and returns data for the HTTP response

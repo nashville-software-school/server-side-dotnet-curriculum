@@ -1,5 +1,5 @@
 # Create a Work Order
-In this chapter we will add the ability to create a new work order
+In this exercise we will add the ability to create a new work order
 
 ## Building the UI
 ### Creating the Form Component
@@ -114,7 +114,7 @@ import { Link } from "react-router-dom";
 You should be able to test navigating to the form and filling it out. Check the console for confirmation that the form is collecting data. 
 
 ## Creating the Endpoint
-The previous chapter introduced `InitiatedByUserProfileId` on `WorkOrder`, but nothing sets it yet. Whoever is logged in and submitting the form is the employee that opened the work order, so the endpoint can look that employee up the same way `AuthController.Me()` does: using the `NameIdentifier` claim from the cookie to find the matching `UserProfile`.
+The previous exercise introduced `InitiatedByUserProfileId` on `WorkOrder`, but nothing sets it yet. Whoever is logged in and submitting the form is the employee that opened the work order, so the endpoint can look that employee up the same way `AuthController.Me()` does: using the `NameIdentifier` claim from the cookie to find the matching `UserProfile`.
 
 Add these `using` directives to the top of `WorkOrderController.cs`:
 ``` csharp

@@ -1,5 +1,5 @@
 # Viewing Work Orders
-In this chapter we will add an API endpoint to get work orders and a component in the front end to view them. 
+In this exercise we will add an API endpoint to get work orders and a component in the front end to view them. 
 
 ## Create a WorkOrder List in the UI
 Add a folder to the `components` folder of the React code called `workorders`. Add a file to the new folder called `WorkOrderList.jsx` and paste the following code:

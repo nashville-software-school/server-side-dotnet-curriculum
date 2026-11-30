@@ -1,5 +1,5 @@
 # Defining our own Types with Classes
-In this chapter we're going to replace the simple strings that represent our products with more complex objects that can store more data about each product. 
+In this exercise we're going to replace the simple strings that represent our products with more complex objects that can store more data about each product. 
 
 Learning Objectives:
 
@@ -89,7 +89,7 @@ The first line in this new snippet looks up the chosen product by index as befor
 We should be able to run our program now. Try it and see what it does!
 
 ## ✍️ Reflections
-1. In this chapter we introduced the idea of a class, and a class _instance_. This can be a hard concept to grasp at first, so it can be helpful to think of metaphors for what it means. We have already mentioned a class as a _blueprint_ or a _template_ for making an object. Another important word we mentioned is _model_ (as in, data model).  This can also be instructive in thinking about what a class is. For example, if I own a particular model of car, like a Honda Accord, many other people also own the same model of car. Each individual car is an _instance_ of the Honda Accord model. We could express creating an Accord for Jim in code like this:
+1. In this exercise we introduced the idea of a class, and a class _instance_. This can be a hard concept to grasp at first, so it can be helpful to think of metaphors for what it means. We have already mentioned a class as a _blueprint_ or a _template_ for making an object. Another important word we mentioned is _model_ (as in, data model).  This can also be instructive in thinking about what a class is. For example, if I own a particular model of car, like a Honda Accord, many other people also own the same model of car. Each individual car is an _instance_ of the Honda Accord model. We could express creating an Accord for Jim in code like this:
 ```csharp
 HondaAccord jimsAccord = new HondaAccord()
 {

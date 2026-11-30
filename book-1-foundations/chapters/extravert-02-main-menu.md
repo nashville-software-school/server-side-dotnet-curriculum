@@ -1,5 +1,5 @@
 # Adding a main menu to ExtraVert
-By the end of this chapter, your app should be able to:
+By the end of this exercise, your app should be able to:
 1. Show a greeting
 1. Display a menu of choices for the user to pick
 1. Once the user has picked a choice, the main menu should be redisplayed for another choice until the user exits. 

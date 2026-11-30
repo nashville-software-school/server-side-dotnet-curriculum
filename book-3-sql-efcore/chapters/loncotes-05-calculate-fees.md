@@ -1,5 +1,5 @@
 # Calculating Late Fees
-In this chapter you will use calculated properties to calculate the late fee for a returned material
+In this exercise you will use calculated properties to calculate the late fee for a returned material
 
 ## Instructions
 1. Add a private static decimal field to the `CheckoutDTO` class called `_lateFeePerDay`,  and set it equal to `.50M`. This will store the amount a patron is charged per day a material is late (50 cents). 
@@ -66,6 +66,6 @@ Let's implement the second option above by creating another DTO to represent the
 1. Restart your application, and test both of the endpoints. They should both work now!
 
 ## Try it for yourself!
-Add another calculated property to the `Patron` class called `Balance` that totals up the unpaid fines that a patron owes. Add a `Paid` property of type `bool` to the `Checkout` class that indicates whether a fee has been paid or not. Try to use the method in this and the previous chapters to break the problem down. Start with a description of the problem, and then pseudo-code. Slowly turn parts of the pseudo-code into actual code as you figure out how to solve each piece. 
+Add another calculated property to the `Patron` class called `Balance` that totals up the unpaid fines that a patron owes. Add a `Paid` property of type `bool` to the `Checkout` class that indicates whether a fee has been paid or not. Try to use the method in this and the previous exercises to break the problem down. Start with a description of the problem, and then pseudo-code. Slowly turn parts of the pseudo-code into actual code as you figure out how to solve each piece. 
 
 Up Next: [Hillary's Hair Care](./hillarys-01-project-requirements.md)

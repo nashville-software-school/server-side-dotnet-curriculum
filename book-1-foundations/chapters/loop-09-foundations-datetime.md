@@ -1,5 +1,5 @@
 # Working with the `DateTime` type
-In this chapter we're going to add some time-related data to our products to determine their age and how long they've been in stock in the Thrown For a Loop store. 
+In this exercise we're going to add some time-related data to our products to determine their age and how long they've been in stock in the Thrown For a Loop store. 
 
 Learning objectives:
 1. Creating an instance of `DateTime`
@@ -63,7 +63,7 @@ We are calculating the time that the item has been in stock by subtracting the `
 
 Test your code with all of the products that you have in your list, and see how it works!
 
-We have just scratched the surface of what `DateTime` can do for us, but this chapter covers some of the most common uses of the type that you will see in the course. We will take a look at one more in the next chapter. 
+We have just scratched the surface of what `DateTime` can do for us, but this exercise covers some of the most common uses of the type that you will see in the course. We will take a look at one more in the next exercise. 
 
 Up Next: [Working with other number types](./loop-10-doubles-and-decimals.md)
 

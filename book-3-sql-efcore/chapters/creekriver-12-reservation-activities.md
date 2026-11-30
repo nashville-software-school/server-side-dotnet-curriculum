@@ -1,5 +1,5 @@
 # Implementing Reservation Activities
-In this chapter we will implement the second feature from the planning chapter: a many-to-many relationship between `Reservation` and a new `Activity` entity, this time with a payload.
+In this exercise we will implement the second feature from the planning exercise: a many-to-many relationship between `Reservation` and a new `Activity` entity, this time with a payload.
 
 ## Adding the `Activity` model
 Add an `Activity.cs` file to the `Models` folder:
@@ -18,7 +18,7 @@ public class Activity
 ```
 
 ## Adding the join entity
-Unlike `Amenity` and `Campsite` in the last chapter, this relationship needs a payload, the `Quantity` of an activity on a given reservation. That means we can't let EF Core infer the join table for us this time, we have to write its class ourselves, so that we have somewhere to put that extra column.
+Unlike `Amenity` and `Campsite` in the last exercise, this relationship needs a payload, the `Quantity` of an activity on a given reservation. That means we can't let EF Core infer the join table for us this time, we have to write its class ourselves, so that we have somewhere to put that extra column.
 
 1. Add a `ReservationActivity.cs` file to the `Models` folder:
     ``` csharp
@@ -34,7 +34,7 @@ Unlike `Amenity` and `Campsite` in the last chapter, this relationship needs a p
         public int Quantity { get; set; }
     }
     ```
-    EF Core will notice `ReservationId` and `ActivityId` and create foreign key constraints to `Reservation` and `Activity`, the same way it has for every other foreign key you've defined so far. `Quantity` is just a regular column on this table, it's the payload we talked about in the planning chapter.
+    EF Core will notice `ReservationId` and `ActivityId` and create foreign key constraints to `Reservation` and `Activity`, the same way it has for every other foreign key you've defined so far. `Quantity` is just a regular column on this table, it's the payload we talked about in the planning exercise.
 1. On the `Reservation` class, add a property to hold the activities added to it:
     ``` csharp
     public List<ReservationActivity> ReservationActivities { get; set; }
@@ -82,7 +82,7 @@ Unlike `Amenity` and `Campsite` in the last chapter, this relationship needs a p
 1. Open pgAdmin and confirm you now have `Activities` and `ReservationActivities` tables.
 
 ## Getting a reservation's activities
-Update the `/api/reservations` endpoint from a few chapters back to include the new relationship:
+Update the `/api/reservations` endpoint from a few exercises back to include the new relationship:
 ``` csharp
 app.MapGet("/api/reservations", (CreekRiverDbContext db) =>
 {
@@ -141,7 +141,7 @@ app.MapGet("/api/reservations", (CreekRiverDbContext db) =>
 Notice that `Include(r => r.ReservationActivities).ThenInclude(ra => ra.Activity)` reads the same way any other `Include`/`ThenInclude` pair has so far, a many-to-many relationship with a payload is still, under the hood, just two one-to-many relationships (`Reservation` to `ReservationActivity`, and `ReservationActivity` to `Activity`) glued together. Because `ReservationActivities` is a list, we build its DTOs with `Select` inside the outer `Select`, the same way you would map any other collection of related data.
 
 ## Updating `TotalCost`
-Now that a reservation can have activities, its `TotalCost` should include what they cost too. Update the `TotalCost` property you added to `ReservationDTO` back in the Calculating Total Nights and Total Cost chapter:
+Now that a reservation can have activities, its `TotalCost` should include what they cost too. Update the `TotalCost` property you added to `ReservationDTO` back in the Calculating Total Nights and Total Cost exercise:
 ``` csharp
 public decimal TotalCost
 {
@@ -157,7 +157,7 @@ public decimal TotalCost
 Test the reservations endpoint again, and confirm `totalCost` now reflects any activities you've added to a reservation.
 
 ## Adding an activity to a reservation
-In the last chapter, setting a campsite's amenities was a single `PUT` that replaced the whole list at once, because a plain `List<Amenity>` was all EF Core needed to figure out the rest. That shortcut doesn't work here: there's no flat list of ids we could send that would also carry each activity's quantity. Instead, let's add one activity at a time:
+In the last exercise, setting a campsite's amenities was a single `PUT` that replaced the whole list at once, because a plain `List<Amenity>` was all EF Core needed to figure out the rest. That shortcut doesn't work here: there's no flat list of ids we could send that would also carry each activity's quantity. Instead, let's add one activity at a time:
 ``` csharp
 app.MapPost("/api/reservations/{id}/activities", (CreekRiverDbContext db, int id, ReservationActivity newReservationActivity) =>
 {
@@ -174,7 +174,7 @@ app.MapPost("/api/reservations/{id}/activities", (CreekRiverDbContext db, int id
     }
 });
 ```
-This should look familiar, it's the same shape as creating a reservation back in the Booking Reservations chapter: take the `id` from the route to set the foreign key, add the new row, save, and catch the `DbUpdateException` that would come from an `ActivityId` that doesn't exist.
+This should look familiar, it's the same shape as creating a reservation back in the Booking Reservations exercise: take the `id` from the route to set the foreign key, add the new row, save, and catch the `DbUpdateException` that would come from an `ActivityId` that doesn't exist.
 
 Test this endpoint with a body like:
 ``` json
@@ -189,6 +189,6 @@ Test this endpoint with a body like:
 1. `POST` a new activity onto one of your reservations, then `GET /api/reservations` again to confirm it shows up.
 
 ## Summary
-This is the end of the walk-through for Entity Framework Core. Before moving to the second column, do the "Up Next" Chapter on Inheritance. After finishing the other columns, check out the explorer chapters for this project.
+This is the end of the walk-through for Entity Framework Core. Before moving to the second column, do the "Up Next" Exercise on Inheritance. After finishing the other columns, check out the explorer exercises for this project.
 
 Up Next: [Inheritance](./explorer-creekriver-03-inheritance.md), then [Loncotes County Library](./loncotes-01-setup.md) once you've finished it.

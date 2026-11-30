@@ -16,7 +16,7 @@ Customers often cancel appointments, so she will need to be able to make this ch
 
 Hillary needs the ability to add new customers and stylists to her system. Occasionally stylists move on to other jobs, and she needs to deactivate them so that new appointments are not accidentally made with them. However, she does not want them completely removed from the system, because she needs to keep records of appointments from former stylists even if she no longer employs them.
 
-> :bulb: `Appointment` and `Service` are a many-to-many relationship, the same shape as Creek River's campsites and amenities. Use [that chapter](./creekriver-11-campsite-amenities.md) as a reference for the pattern, not a script to copy.
+> :bulb: `Appointment` and `Service` are a many-to-many relationship, the same shape as Creek River's campsites and amenities. Use [that exercise](./creekriver-11-campsite-amenities.md) as a reference for the pattern, not a script to copy.
 
 ## Planning 
 1. Start by creating some wireframes for this application. Hillary didn't mention how the app should look, or how to organize it and navigate through it. This is up to you. She is hoping you will build a clean, professional interface that is easy to use.
@@ -37,7 +37,7 @@ The template already has the API and the React client wired up and talking to ea
 1. Start the API with the VS Code debugger, then in the `client` directory run `npm run dev`. Confirm you see the greeting message from `Home.jsx` before continuing. This proves the client, the proxy, and the API are already talking to each other.
 1. Install the packages you'll need for EF Core and Npgsql, the same as in the ["Creating the Project"](./creekriver-01-setup.md#creating-the-project) step of Creek River (`Npgsql.EntityFrameworkCore.PostgreSQL` and `Microsoft.EntityFrameworkCore.Design`), and set up `dotnet user-secrets` with a connection string for a new `HillarysHairCare` database, using a key name specific to this project.
 1. Use your ERD to [create models](./creekriver-01-setup.md#models) for `Stylist`, `Customer`, `Appointment`, and `Service`. Use Creek River's models as a reference for the pattern (composition for related data, `[Required]` for `NOT NULL` columns, a DTO for each model), not as code to copy. Your entities and properties are your own.
-1. Use the [DbContext chapter](./creekriver-02-db-context.md) from Creek River as a guide to creating your own `HillarysHairCareDbContext` class, seeding it with data, and configuring `Program.cs` to use EF Core and Npgsql.
+1. Use the [DbContext exercise](./creekriver-02-db-context.md) from Creek River as a guide to creating your own `HillarysHairCareDbContext` class, seeding it with data, and configuring `Program.cs` to use EF Core and Npgsql.
 1. Once your models and `DbContext` are in place, create the initial migration and create the database.
 1. At this point, you may want to add, commit, and push this code to the remote repository.    
 

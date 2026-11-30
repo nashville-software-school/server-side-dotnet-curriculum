@@ -1,5 +1,5 @@
 # :bike: Authentication and Authorization
-In this chapter we will explore the concepts of authentication and authorization, and how they are implemented in Bianca's Bike Shop.
+In this exercise we will explore the concepts of authentication and authorization, and how they are implemented in Bianca's Bike Shop.
 
 ## Definitions
 

@@ -1,5 +1,5 @@
 # Creating a new Web API project
-In this chapter we will go over the steps for creating a new ASP.NET Core Web API using the Minimal APIs feature. You can use this setup guide for all of the projects in this book. 
+In this exercise we will go over the steps for creating a new ASP.NET Core Web API using the Minimal APIs feature. You can use this setup guide for all of the projects in this book. 
 
 Web APIs respond to HTTP requests with HTTP responses. Here are two short videos as a refresher on how HTTP requests and responses are structured:
 
@@ -47,7 +47,7 @@ There is also a `Program.cs` file, which is the entrypoint to the application, j
 
 ### What's different
 
-In the `csproj` file, you'll notice a `PackageReference` node for `Microsoft.AspNetCore.OpenApi`. Package references in .NET are a lot like dependencies in the `package.json` file in an npm project. They are references for outside libraries and projects that your project needs to work correctly. This particular package lets ASP.NET Core generate a document describing your API's endpoints (this is called an OpenAPI document). We're about to add one more package reference of our own, to get a nice UI in the browser for exploring that document and testing your API. There is an explorer chapter with a tutorial in its use. 
+In the `csproj` file, you'll notice a `PackageReference` node for `Microsoft.AspNetCore.OpenApi`. Package references in .NET are a lot like dependencies in the `package.json` file in an npm project. They are references for outside libraries and projects that your project needs to work correctly. This particular package lets ASP.NET Core generate a document describing your API's endpoints (this is called an OpenAPI document). We're about to add one more package reference of our own, to get a nice UI in the browser for exploring that document and testing your API. There is an explorer exercise with a tutorial in its use. 
 
 There are two more new files called `appsettings.json` and `appsettings.Development.json`. They hold configuration data for the application that gets used when starting the app. We will use these files later, but you can leave them alone for now.
 
@@ -92,7 +92,7 @@ All of the code above is setting up the application to be ready to serve as a we
     app.UseSwaggerUI();
     ```
 
-`Swashbuckle` is a package that reads the OpenAPI document and builds an interactive web page from it, where you can see every endpoint in your API and try them out right in the browser. There's an explorer chapter later in this book with a tutorial on using that UI; for the required chapters, you'll mostly use Yaak instead.
+`Swashbuckle` is a package that reads the OpenAPI document and builds an interactive web page from it, where you can see every endpoint in your API and try them out right in the browser. There's an explorer exercise later in this book with a tutorial on using that UI; for the required exercises, you'll mostly use Yaak instead.
 
 We will edit this block of code again later on in the book (for example, when we add Authentication to protect our app from unauthenticated users), but for now you can always leave it alone at the top of the file. 
 
@@ -146,6 +146,6 @@ This code creates an _endpoint_ in the application. This is an important concept
 
 `.WithName("GetWeatherForecast")` at the end is optional, and is for documentation purposes. We won't be using it in the course. 
 
-In the next chapter, we'll see how we can interact with this API and add another endpoint to it. 
+In the next exercise, we'll see how we can interact with this API and add another endpoint to it. 
 
 Up Next: [Sending requests to the API](./honeyrae-02-testing-web-api.md)

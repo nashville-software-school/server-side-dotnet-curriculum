@@ -44,7 +44,7 @@ while (response > 5 || response < 1)
 
 This isn't really any different than the way you would write this `while` condition in JS. 
 
-Run the program and see what it does! Test the basic functionality and make sure that it works. Then, test all of the edge cases you can think of. There's at least one that we need to fix - we'll take care of that in a few chapters. 
+Run the program and see what it does! Test the basic functionality and make sure that it works. Then, test all of the edge cases you can think of. There's at least one that we need to fix - we'll take care of that in a few exercises. 
 
 >It's important to not be afraid to break your program, especially when you're working on something new. The errors you see will eventually be extremely informative to you, and you would rather see them while writing code than see them in the logs of your (broken) deployed application.  Seeing errors is usually great news, because it means you at least have a clue what's wrong. Bugs that don't present as errors are much harder to fix. 
 

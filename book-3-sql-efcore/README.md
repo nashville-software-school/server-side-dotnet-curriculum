@@ -73,7 +73,7 @@ Before diving in, it helps to know the order a SQL query actually executes in �
 | A `dotnet ef` command (`migrations add`, `database update`) fails with a build/file-lock error | The app is probably still running. `dotnet ef` commands build your project themselves, and can't do that while the compiled output is locked by an app that's already running. Stop the debugger, or `Ctrl+C` out of a running `dotnet watch run`, then try again. |
 
 ## 🔍 Additional Materials
-|:compass: Explorer Chapters|
+|:compass: Explorer Exercises|
 |-|
 |🍯 💻 [Handling Related Data On Delete](./chapters/explorer-honeyrae-01-cascade-delete.md) |
 |🍯 💻 [Finishing Honey Rae's with Npgsql](./chapters/explorer-honeyrae-02-complete.md) |

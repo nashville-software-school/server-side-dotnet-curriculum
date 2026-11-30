@@ -1,5 +1,5 @@
 # Dependency Injection with Constructors
-This chapter will focus on how to use the db context classes inside the controllers using _dependency injection_.
+This exercise will focus on how to use the db context classes inside the controllers using _dependency injection_.
 
 ## A closer look at constructors
 A constructor is a method-like member of a class that provides extra logic for setting up the class to be ready to use. Constructors always have the same name as the class, are public, and don't have a return type. Here's an example of a simple class with a constructor:

@@ -1,5 +1,5 @@
 # Making Client Requests to the Car Builder API
-In this chapter you will connect a Car Builder client to the new .NET API, putting the CORS skills from Honey Rae's to work in a project that isn't set up with a proxy.
+In this exercise you will connect a Car Builder client to the new .NET API, putting the CORS skills from Honey Rae's to work in a project that isn't set up with a proxy.
 
 ## Refactoring the client
 Expand whichever path matches your situation, and follow it all the way down, the two paths meet back up at the CORS section below.

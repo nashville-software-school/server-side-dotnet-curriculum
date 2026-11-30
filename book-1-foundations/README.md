@@ -60,7 +60,7 @@ Work you way down through these lessons, one at a time:
 
 ## 🔍 Additional Materials
 
-|:compass: Explorer Chapters (after you finish the self assessment or are otherwise waiting)|
+|:compass: Explorer Exercises (after you finish the self assessment or are otherwise waiting)|
 |--|
 |:football::curly_loop: [DateTimes in Depth](./chapters/explorer-loop-01-datetimes.md)|
 |:potted_plant: [Dictionaries and Arrays](./chapters/explorer-extravert-01-collections.md)|

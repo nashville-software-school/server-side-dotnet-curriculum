@@ -1,5 +1,5 @@
 # Introduction to Methods
-In this chapter we will wrap our current code in a method (like a function) so that we can run it multiple times, and will add two other methods to implement looking up the latest additions to the stock. 
+In this exercise we will wrap our current code in a method (like a function) so that we can run it multiple times, and will add two other methods to implement looking up the latest additions to the stock. 
 
 Learning objectives: 
 
@@ -146,7 +146,7 @@ else if (choice == "3")
 Run the app and try all of the options. Check to make sure that only the unsold, recent products appear when you select `3`.
 
 ## `void`
-You'll have noticed that all of the methods we have written so far start with the word `void`. All methods are declared with a _return type_, indicating what the type of data the output of the method will be. Our methods we wrote in this chapter don't return anything in particular (as you can see, none of them have the `return` keyword inside of them). When a method doesn't use the `return` keyword anywhere, we say that its return type is `void`. In Javascript, the return type of a function without `return` in it is `undefined`. In later projects in this book, we will introduce methods that return other types besides `void`. 
+You'll have noticed that all of the methods we have written so far start with the word `void`. All methods are declared with a _return type_, indicating what the type of data the output of the method will be. Our methods we wrote in this exercise don't return anything in particular (as you can see, none of them have the `return` keyword inside of them). When a method doesn't use the `return` keyword anywhere, we say that its return type is `void`. In Javascript, the return type of a function without `return` in it is `undefined`. In later projects in this book, we will introduce methods that return other types besides `void`. 
 ## ✍️ Reflections
 1. Take a look at the methods (again, methods are like functions) that we added to our project. Try to think of a few reasons why these functions were helpful to us in making this program. Share your thoughts with your team, see what your colleagues thought as well!
 1. We're finishing up with Thrown For a Loop. If you have time, it can be instructive to try to rewrite this program in Javascript. Notice where it isn't a 1-to-1 translation.  Do you know of JS features that would make some of this code shorter and more readable? C# has many of those features too, and we will be introducing some more in the next projects. 

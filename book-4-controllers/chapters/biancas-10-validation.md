@@ -1,8 +1,8 @@
 # Data Validation with Data Annotations
-Right now, nothing stops a client from submitting a work order with an empty description, or one that's thousands of characters long. In this chapter you'll see how Data Annotations can validate incoming data before it ever reaches the database, and how the API communicates what went wrong back to the client.
+Right now, nothing stops a client from submitting a work order with an empty description, or one that's thousands of characters long. In this exercise you'll see how Data Annotations can validate incoming data before it ever reaches the database, and how the API communicates what went wrong back to the client.
 
 ## Using the `DataAnnotations` namespace
-The attributes in this chapter come from `System.ComponentModel.DataAnnotations`. You've already used one member of this namespace, `[Required]`, to control which columns are `NOT NULL` in the database. This chapter covers a different job for the same namespace: validating data that's submitted to an endpoint.
+The attributes in this exercise come from `System.ComponentModel.DataAnnotations`. You've already used one member of this namespace, `[Required]`, to control which columns are `NOT NULL` in the database. This exercise covers a different job for the same namespace: validating data that's submitted to an endpoint.
 
 ## Restricting the Length of a Work Order's Description
 Take a look at the `Description` property on `WorkOrder`:

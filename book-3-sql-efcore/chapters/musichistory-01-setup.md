@@ -1,6 +1,6 @@
 # Creating a Database with pgAdmin
 
-There are a number of ways you will learn to create new databases in this course. In this chapter we will go over creating a database using the pgAdmin UI. This process is useful for exercises like the next chapter, and you will find it useful if you want to practice PostgreSQL on its own, without a web application. 
+There are a number of ways you will learn to create new databases in this course. In this exercise we will go over creating a database using the pgAdmin UI. This process is useful for exercises like the next exercise, and you will find it useful if you want to practice PostgreSQL on its own, without a web application. 
 
 ## Instructions for `MusicHistory` database
 1. Open pgAdmin
@@ -177,7 +177,7 @@ It is usually a good idea to save SQL scripts like the ones we wrote today for f
 1. In pgAdmin, click on the query window that has the `CREATE TABLE` statements.
 1. Click the Save button, and use the dialog to find the `MusicHistory` directory we just created. In the file Name field, input `01_MusicHistory_Create.sql`. We prefix the file with `01` to indicate that this script needs to run before `02`, which will be the other script. Click, save, and you will see that the Title of the query window has changed to the file Name
 1. Click on the second query window with the `INSERT` statements. Save this query as `02_MusicHistory_Seed.sql` in the same directory. 
-1. Now, if you ever need to recreate the database, you can refer to these scripts, and run them in order on a new database. You will learn more about how to use these scripts in upcoming chapters.
+1. Now, if you ever need to recreate the database, you can refer to these scripts, and run them in order on a new database. You will learn more about how to use these scripts in upcoming exercises.
 
 ## ✍️ Reflections
 

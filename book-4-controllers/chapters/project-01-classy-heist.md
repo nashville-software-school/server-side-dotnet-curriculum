@@ -1,5 +1,5 @@
 # Heist Part II
-In this explorer chapter, you will rewrite the Plan Your Heist program using classes and interfaces. You do _not_ need to start with the code from the previous exercise. This program will be a new console application, which you should know how to create. 
+In this explorer exercise, you will rewrite the Plan Your Heist program using classes and interfaces. You do _not_ need to start with the code from the previous exercise. This program will be a new console application, which you should know how to create. 
 
 ## Setup and Requirements
 

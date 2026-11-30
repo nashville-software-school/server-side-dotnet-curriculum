@@ -1,5 +1,5 @@
 # Submitting a New Order
-In this chapter we will update Car Builder to submit a new order to the API and retrieve orders from the API. 
+In this exercise we will update Car Builder to submit a new order to the API and retrieve orders from the API. 
 
 ## Submitting orders
 

@@ -1,5 +1,5 @@
 # Using Npgsql to connect to PostgreSQL from the Web API
-In this chapter we will connect to our PostgreSQL database programmatically inside the HoneyRaesAPI project, and create the query to get all Employees inside the handler for that endpoint.
+In this exercise we will connect to our PostgreSQL database programmatically inside the HoneyRaesAPI project, and create the query to get all Employees inside the handler for that endpoint.
 
 ## Adding the `Npgsql` dependency to the project
 The .NET runtime does not include by default a library for connecting to PostgreSQL, so we will have to add a package to the project that does that for use. We can download just such a package (called Npgsql) from the Nuget package registry (kind of like the `npm install ...` of .NET). 
@@ -50,7 +50,7 @@ app.MapGet("/api/employees", () =>
 });
 ```
 
-Restart the debugger, and test this endpoint in Yaak. You should get back the same list of employees you were getting before, the only difference is that they're now coming from your PostgreSQL database instead of an in-memory collection. If you get an error instead, double check your connection string, particularly your password, and make sure the database and table names match what you created in the last chapter.
+Restart the debugger, and test this endpoint in Yaak. You should get back the same list of employees you were getting before, the only difference is that they're now coming from your PostgreSQL database instead of an in-memory collection. If you get an error instead, double check your connection string, particularly your password, and make sure the database and table names match what you created in the last exercise.
 
 ### Wait, what now?
 Yes, that is a lot of new code. It has been commented extensively to explain each line, but there is a larger context that you need to understand what is going on here. 

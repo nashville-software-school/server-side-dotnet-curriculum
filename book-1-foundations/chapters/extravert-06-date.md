@@ -1,6 +1,6 @@
 # Adding an "Available Until" Date
 
-This chapter will add the ability to provide an expiration date for a plant post, after which time the plant will be unavailable even if it is not sold.
+This exercise will add the ability to provide an expiration date for a plant post, after which time the plant will be unavailable even if it is not sold.
 
 ## Feature requirements
 

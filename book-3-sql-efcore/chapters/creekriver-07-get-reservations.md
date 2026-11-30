@@ -46,7 +46,7 @@ Here it might be helpful to imagine the SQL query that this method chain will pr
 1. The first `Include` will `JOIN` the `UserProfiles` table
 1. The second `Include` will further `JOIN` the `Campsites` table
 1. `ThenInclude` is called when you want to `JOIN` to a table that is not the original table. It must immediately follow the `Include` call that `JOIN`s the table that you wish to `JOIN` to. In this case, because we can only get to `CampsiteTypes` from `Campsites`, and not the original `Reservations` table, we call `ThenInclude` to add `CampsiteTypes` data to the `Campsites` data right after the `Include` call to `JOIN` `Campsites`
-1. `OrderBy` is a regular LINQ method (see the [Advanced LINQ: Nineties TV](./explorer-ninetiestv-01-advanced-linq.md) explorer chapter!), but corresponds directly to the `ORDER BY` keywords in SQL. The [LINQ Cheatsheet](../../book-1-foundations/chapters/resource-09-linq.md) is worth a look too if any of the LINQ syntax here feels rusty.
+1. `OrderBy` is a regular LINQ method (see the [Advanced LINQ: Nineties TV](./explorer-ninetiestv-01-advanced-linq.md) explorer exercise!), but corresponds directly to the `ORDER BY` keywords in SQL. The [LINQ Cheatsheet](../../book-1-foundations/chapters/resource-09-linq.md) is worth a look too if any of the LINQ syntax here feels rusty.
 1. We create a new `ReservationDTO` for each reservation, and populate the `UserProfileDTO` and `CampsiteDTO` (and the `CampsiteDTO`'s `CampsiteTypDTO`!) data from the nested objects in the results.
 
 The full SQL query this generates will be something like this:

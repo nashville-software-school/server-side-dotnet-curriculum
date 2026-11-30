@@ -4,7 +4,7 @@
 |---|---|
 | What are the requirements for my proposal? | It's on the [Learning Platform](https://learning.nss.team/) |
 | How should I build my user stories? | Refer to the tickets in [Deshawn's](../book-2-web-apis/chapters/deshawns-02-user-stories.md) |
-| How should I set up my project and directories? | The HouseRules [setup chapter](../book-4-controllers/chapters/houserules-01-setup.md) shows you exactly how to do it. |
+| How should I set up my project and directories? | The HouseRules [setup exercise](../book-4-controllers/chapters/houserules-01-setup.md) shows you exactly how to do it. |
 | How should I build my project README | It's on the [Learning Platform](https://learning.nss.team/) |
 | How do I know who the authenticated user is? | `App.jsx` has a state variable called `loggedInUser` that should have a value when a user is logged in. Pass that variable as a prop down to any component that needs it. If it is impractical to pass that prop down into many nested components (prop drilling), a component can use the `tryGetLoggedInUser` function in the `authManager` module to retrieve the user associated with the login cookie from the API.|
 | How often should I push to GitHub? | <ul><li>Each time you get something working</li><li>Each time you complete the code on a feature branch</li><li>If you feel anxious that it's been a while since your last push</li></ul>  |

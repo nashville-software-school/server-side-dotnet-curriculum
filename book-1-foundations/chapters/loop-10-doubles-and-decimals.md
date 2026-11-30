@@ -1,5 +1,5 @@
 # Doubles and Decimals
-In this chapter we're going to (1) change the Price property to use the `decimal` type, (2) add a `Condition` property to the `Product`s to rate the wear-and-tear on them, and (3) display the total value of the inventory to the user.
+In this exercise we're going to (1) change the Price property to use the `decimal` type, (2) add a `Condition` property to the `Product`s to rate the wear-and-tear on them, and (3) display the total value of the inventory to the user.
 
 Learning Objectives:
 1. Declaring and initializing `double` and `decimal`

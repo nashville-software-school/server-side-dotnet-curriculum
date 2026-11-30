@@ -1,8 +1,8 @@
 # A Tour of Bianca's Bike Shop
-In this chapter we will introduce the concept of a controller and how to add controller methods to create endpoints with routes. Depending on how you like to work, you will read this carefully now, or skim it. Some like to have all the details up front, and others like to learn them later after working through the exercises. After you finish Bianca's exercises, come back to these tour chapters again to solidify your conceptual understanding. 
+In this exercise we will introduce the concept of a controller and how to add controller methods to create endpoints with routes. Depending on how you like to work, you will read this carefully now, or skim it. Some like to have all the details up front, and others like to learn them later after working through the exercises. After you finish Bianca's exercises, come back to these tour exercises again to solidify your conceptual understanding. 
 
 ## `Program.cs`
-This file is generally very different from previous books, and this is partially because of all of the authentication logic that wasn't there before (we'll look at that in the next chapter.) Notice, however, that there are no endpoints. Instead, that is all replaced with one statement:
+This file is generally very different from previous books, and this is partially because of all of the authentication logic that wasn't there before (we'll look at that in the next exercise.) Notice, however, that there are no endpoints. Instead, that is all replaced with one statement:
 ``` csharp
 app.MapControllers();
 ```
@@ -45,7 +45,7 @@ This class has a number of _attributes_ on it and on the methods that you haven'
 1. All controllers in your program should be _decorated_ with the `ApiController` attribute, and should _inherit_ `ControllerBase`. 
 1. A controller contains all of the endpoints for a specific resource. In this case, all endpoints related to the Bikes resource. Usually you will have one controller for each resource available in the API. 
 1. The `BikeController` class also has a `Route` attribute. This tells the framework what route segment should be associated with all of the endpoints in the controller. In this case, `"api/[controller]"` tells the framework to use the first part of the controller name ("Bike") to create the route. So all of the endpoints in this controller will have URLs that start with `"/api/bike"` (it is case insensitive)
-1. Finally, the `Get` method is an endpoint. The `Ok` method that gets called inside `Get` will create an HTTP response with a status of `200`, as well as the data that's passed in. It is decorated with the `HttpGet` attribute to mark it as a `GET` endpoint, but is technically unnecessary as `GET` is the default. `Authorize` will be covered in the next chapter. 
+1. Finally, the `Get` method is an endpoint. The `Ok` method that gets called inside `Get` will create an HTTP response with a status of `200`, as well as the data that's passed in. It is decorated with the `HttpGet` attribute to mark it as a `GET` endpoint, but is technically unnecessary as `GET` is the default. `Authorize` will be covered in the next exercise. 
 1. You've already seen `BikeDTO` and the rest of this project's DTOs back in book 2 and book 3, they work exactly the same way here. `Select` projects each `Bike` entity into its `BikeDTO`, giving you full control over the exact shape of the JSON response.
 
 Up Next: [Bianca's Tour II: Auth](./biancas-03-auth.md)

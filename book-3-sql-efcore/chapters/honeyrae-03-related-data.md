@@ -1,5 +1,5 @@
 # Getting an Employee with their ServiceTickets
-In this chapter we will cover getting an employee by id with their service tickets, which come from a separate table.
+In this exercise we will cover getting an employee by id with their service tickets, which come from a separate table.
 
 ## Replacing the `/api/employees/{id}` endpoint
 Replace your current endpoint with this:

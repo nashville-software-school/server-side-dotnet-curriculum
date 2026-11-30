@@ -1,5 +1,5 @@
 # Planning Two New Features: Amenities and Activities
-In this chapter we will practice a skill that matters just as much as writing code: pausing to replan before making a change that affects your data model. Creek River has two new business requirements, and both of them need a relationship you haven't built yet. Before we touch any models, let's write user stories for each and think through what's about to change, and why.
+In this exercise we will practice a skill that matters just as much as writing code: pausing to replan before making a change that affects your data model. Creek River has two new business requirements, and both of them need a relationship you haven't built yet. Before we touch any models, let's write user stories for each and think through what's about to change, and why.
 
 ## Requirement 1: Campsite Amenities
 Creek River wants guests to be able to see which amenities a campsite offers, things like WiFi, a fire pit, a water hookup, or being pet friendly. The same amenity, "Fire Pit," can apply to many different campsites, and a single campsite usually offers more than one amenity.

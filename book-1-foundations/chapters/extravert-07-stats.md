@@ -1,6 +1,6 @@
 # Statistics for the ExtraVert App
 
-In this chapter we will allow the user to view some statistics about the plants that are listed on the app.
+In this exercise we will allow the user to view some statistics about the plants that are listed on the app.
 
 ## Feature requirements
 

@@ -1,5 +1,5 @@
 # Handling Walker Cities in Deshawn's Dog Walking
-In DeShawn's Dog Walking, a city can have many walkers in it, and a walker can walk in many cities. Therefore, the relationship between walker and city is _many-to-many_, the same shape you already built for `ServiceTicket`s and `Employee`s back in [Honey Rae's](./honeyrae-12-many-to-many.md). The idea is the same here, applied to a new pair of entities. Work through the requirements below with your pair, using that chapter as a reference for the pattern, not a script to copy.
+In DeShawn's Dog Walking, a city can have many walkers in it, and a walker can walk in many cities. Therefore, the relationship between walker and city is _many-to-many_, the same shape you already built for `ServiceTicket`s and `Employee`s back in [Honey Rae's](./honeyrae-12-many-to-many.md). The idea is the same here, applied to a new pair of entities. Work through the requirements below with your pair, using that exercise as a reference for the pattern, not a script to copy.
 
 ## Requirements
 1. Add a `Walker` class, a `City` class, and a joining `WalkerCity` class to connect them, with a `WalkerId` and a `CityId`.

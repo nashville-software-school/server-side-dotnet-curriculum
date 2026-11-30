@@ -1,5 +1,5 @@
 # Deleting an Employee
-In this chapter we will cover deleting an employee by id. 
+In this exercise we will cover deleting an employee by id. 
 
 ## Adding the endpoint
 Add this endpoint to `Program.cs`
@@ -32,6 +32,6 @@ Things to note:
 > :bulb: Every `Employee` endpoint now reads from and writes to the database instead of the `employees` collection at the top of `Program.cs`, so that collection itself doesn't do anything anymore, **unless** you have other endpoints that still read from it. If your `ServiceTicket` endpoints haven't been converted to SQL yet, they may still be looking up assigned employees out of that same `employees` collection, so leave it in place for now. Once every endpoint in your API, `Employee`, `Customer`, and `ServiceTicket` alike, is reading from and writing to the database, none of the collections you seeded `Program.cs` with back in Book 2 are doing anything anymore, and you're free to comment them out or delete them entirely.
 
 ## Summary
-This is the end of the tutorial on using Npgsql to work with a PostgreSQL database in a .NET web API. This is really only an introduction to this technology, and is meant to show you how much goes into communicating with a database. In the next part, we are going to start using Npgsql with another technology called Entity Framework Core. It will abstract away much of the work that you did in this part. _However_: Knowing how to work with Npgsql (and ADO.NET, the library that Npgsql is based on) is worthwhile, and many developers and codebases use it without Entity Framework Core. If you have time, look at the explorer chapters that go further in depth on Npgsql. It is also worth knowing that other .NET developers may be more familiar with ADO.NET, which is used to connect to Sql Server and Oracle databases, not PostgreSQL. Npgsql works in almost exactly the same way, and uses most of the same method names.   
+This is the end of the tutorial on using Npgsql to work with a PostgreSQL database in a .NET web API. This is really only an introduction to this technology, and is meant to show you how much goes into communicating with a database. In the next part, we are going to start using Npgsql with another technology called Entity Framework Core. It will abstract away much of the work that you did in this part. _However_: Knowing how to work with Npgsql (and ADO.NET, the library that Npgsql is based on) is worthwhile, and many developers and codebases use it without Entity Framework Core. If you have time, look at the explorer exercises that go further in depth on Npgsql. It is also worth knowing that other .NET developers may be more familiar with ADO.NET, which is used to connect to Sql Server and Oracle databases, not PostgreSQL. Npgsql works in almost exactly the same way, and uses most of the same method names.   
 
 Up Next: [Back to Book 3](../README.md)

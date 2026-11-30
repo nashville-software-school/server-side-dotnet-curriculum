@@ -25,7 +25,7 @@ List<Employee> employees = new List<Employee> { };
 List<ServiceTicket> serviceTickets = new List<ServiceTicket> { };
 ```
 
-You're also about to use the DTO classes you created in the last chapter, and those live in their own nested namespace, `HoneyRaesAPI.Models.DTOs`, separate from `HoneyRaesAPI.Models` itself. Importing one doesn't automatically import the other, so add this line as well:
+You're also about to use the DTO classes you created in the last exercise, and those live in their own nested namespace, `HoneyRaesAPI.Models.DTOs`, separate from `HoneyRaesAPI.Models` itself. Importing one doesn't automatically import the other, so add this line as well:
 ```csharp
 using HoneyRaesAPI.Models.DTOs;
 ```
@@ -54,7 +54,7 @@ app.MapGet("/servicetickets", () =>
     });
 });
 ```
-3. Start the debugger for your project using VS Code (refer to the earlier chapter where we cover this if you've forgotten how)
+3. Start the debugger for your project using VS Code (refer to the earlier exercise where we cover this if you've forgotten how)
 4. In Yaak, make a `GET` request to `http://localhost:<port>/servicetickets`. Check to make sure you got the right data back in the response. 
 
 ### What did we just do?

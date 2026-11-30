@@ -1,5 +1,5 @@
 # Implementing the Many-to-Many Relationship
-In this chapter we will implement the plan from the last chapter: a joining entity that lets a `ServiceTicket` have any number of `Employee`s assigned to it. Because this replaces a relationship that already existed, we'll also need to go back and amend a few endpoints we already built.
+In this exercise we will implement the plan from the last exercise: a joining entity that lets a `ServiceTicket` have any number of `Employee`s assigned to it. Because this replaces a relationship that already existed, we'll also need to go back and amend a few endpoints we already built.
 
 ## Updating the data models
 1. Create a new class called `ServiceTicketEmployee`, with `Id`, `ServiceTicketId`, and `EmployeeId` properties. This is our join table, each row in it will represent one employee's assignment to one ticket.
@@ -11,7 +11,7 @@ In this chapter we will implement the plan from the last chapter: a joining enti
     ```csharp
     public List<EmployeeDTO> Employees { get; set; }
     ```
-1. `Employee` already has a `ServiceTickets` property from a few chapters back, you can leave that as it is.
+1. `Employee` already has a `ServiceTickets` property from a few exercises back, you can leave that as it is.
 1. Back in `Program.cs`, add a new collection alongside your other three, and seed it the same way you seeded the others, with collection initializers. Remove any `EmployeeId` values you were setting directly on a service ticket, that property is gone now, and add a few `ServiceTicketEmployee` rows instead, connecting some of your tickets to one or more employees:
     ```csharp
     List<ServiceTicketEmployee> serviceTicketEmployees = new List<ServiceTicketEmployee>
@@ -107,7 +107,7 @@ The rest of that endpoint still builds the `EmployeeDTO` with its `ServiceTicket
 You built this one yourself back when you added the GET endpoints for employees and customers, following the same shape as the `/api/employees/{id}` example. Nothing about the lookup itself changes here, a customer's tickets are still found directly by `CustomerId`, but the `ServiceTicketDTO` it builds needs the same fix as the other two endpoints: drop the `EmployeeId = t.EmployeeId` line.
 
 ## PUT `/api/servicetickets/{id}`
-This is the endpoint that actually needs to create, update, and remove assignments, the one you wrote a few chapters ago. Remove the line that sets `EmployeeId`, and add this in its place:
+This is the endpoint that actually needs to create, update, and remove assignments, the one you wrote a few exercises ago. Remove the line that sets `EmployeeId`, and add this in its place:
 ```csharp
 // remove the ticket's current employee assignments...
 serviceTicketEmployees = serviceTicketEmployees.Where(ste => ste.ServiceTicketId != id).ToList();

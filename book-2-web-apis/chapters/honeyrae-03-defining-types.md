@@ -1,9 +1,9 @@
 # Defining types for `HoneyRaesAPI`
-In this chapter we will use classes to define the application-specific types for HoneyRaesAPI, and learn how to use namespaces to better organize our code. 
+In this exercise we will use classes to define the application-specific types for HoneyRaesAPI, and learn how to use namespaces to better organize our code. 
 
 ## Data Models and Namespaces
 
-For the rest of the course starting with this chapter, we are going to keep all of the data type files we create in a folder called `Models`. Go ahead and create that folder in VS Code or the terminal. It should be in the same directory as `Program.cs` and the `csproj` file. 
+For the rest of the course starting with this exercise, we are going to keep all of the data type files we create in a folder called `Models`. Go ahead and create that folder in VS Code or the terminal. It should be in the same directory as `Program.cs` and the `csproj` file. 
 
 ### Namespaces
 

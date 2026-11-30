@@ -1,5 +1,5 @@
 # Displaying Bikes 
-In this chapter you will complete a feature to show a list of Bikes on the home page, as well as a bike's details when it is selected. 
+In this exercise you will complete a feature to show a list of Bikes on the home page, as well as a bike's details when it is selected. 
 
 ## Display All Bikes
 
@@ -41,7 +41,7 @@ public IActionResult Get()
     return Ok(_dbContext.Bikes.Include(b => b.Owner).ToList());
 }
 ```
-Notice this replaces the `BikeDTO` projection you saw in the tour chapter with the `Bike` entity directly. For the rest of this book, the endpoints you build will mostly return entities directly rather than DTOs, so that the focus stays on controllers, routing, and auth. You already know DTOs well from books 2 and 3, feel free to keep using them in your own endpoints if you'd rather, the rest of this book just won't require it.
+Notice this replaces the `BikeDTO` projection you saw in the tour exercise with the `Bike` entity directly. For the rest of this book, the endpoints you build will mostly return entities directly rather than DTOs, so that the focus stays on controllers, routing, and auth. You already know DTOs well from books 2 and 3, feel free to keep using them in your own endpoints if you'd rather, the rest of this book just won't require it.
 
 The `Authorize` attribute is commented out for now, so that we can test the method in Yaak without logging in. Test the method to see that the bike objects now include their owners. Once you have confirmed that the endpoint works, _uncomment_ the `Authorize` attribute to ensure that only logged in users will be able to access it. 
 

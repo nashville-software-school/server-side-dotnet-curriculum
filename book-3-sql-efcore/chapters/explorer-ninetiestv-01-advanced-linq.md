@@ -1,5 +1,5 @@
 # :tv: Advanced LINQ: Nineties TV
-You've been using LINQ since Book 1, and `OrderBy` back in [Get reservations](./creekriver-07-get-reservations.md) is the newest method you've picked up here in Book 3. If any of the basics feel rusty, the [LINQ Cheatsheet](../../book-1-foundations/chapters/resource-09-linq.md) covers `Where`, `Select`, `First`/`FirstOrDefault`, `Any`/`All`, `Count`, `OrderBy`/`OrderByDescending`, and the math methods (`Sum`, `Average`, `Min`, `Max`). This chapter isn't going to re-teach those, it covers a few more methods worth knowing, then points you at a much bigger set of practice problems than the short drills you've already done.
+You've been using LINQ since Book 1, and `OrderBy` back in [Get reservations](./creekriver-07-get-reservations.md) is the newest method you've picked up here in Book 3. If any of the basics feel rusty, the [LINQ Cheatsheet](../../book-1-foundations/chapters/resource-09-linq.md) covers `Where`, `Select`, `First`/`FirstOrDefault`, `Any`/`All`, `Count`, `OrderBy`/`OrderByDescending`, and the math methods (`Sum`, `Average`, `Min`, `Max`). This exercise isn't going to re-teach those, it covers a few more methods worth knowing, then points you at a much bigger set of practice problems than the short drills you've already done.
 
 ## A Few More Methods
 

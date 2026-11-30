@@ -1,9 +1,9 @@
 # Music History Practice Queries
-In this chapter you will write several queries to answer questions about the data in `MusicHistory`. Try to write the most specific query for each question that gets the information requested. 
+In this exercise you will write several queries to answer questions about the data in `MusicHistory`. Try to write the most specific query for each question that gets the information requested. 
 
 > <small>It is definitely ok to examine the full tables of data to gut check your answers, _however_: it is not necessarily helpful for your learning to examine all of the data before you write the queries. This database is very small, and it is easy to see, for example, that a genre has a particular id. You might be tempted to search for songs by a particular genre_id. But with a much larger database, it would not be so easy to find that genre name in a table of 1000 genres, and you would have to write a SQL query to find that genre_id. If the request for data only provides you with a genre name to search for songs, write a query that assumes that's the only thing you know about the data you're searching for (in addition to the tables and columns that are available). Your SQL queries themselves are your main window into the data, the sooner you treat them as such the better. </small> 
 
-> ⭐ Exercises marked with a star are the ones you need to complete before moving on — they cover skills (and in a few cases, data) that later chapters build on. Everything else is optional extra practice you can come back to anytime.
+> ⭐ Exercises marked with a star are the ones you need to complete before moving on — they cover skills (and in a few cases, data) that later exercises build on. Everything else is optional extra practice you can come back to anytime.
 
 ## Setup
 1. Open pgAdmin. 

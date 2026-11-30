@@ -1,5 +1,5 @@
 # Completing and Assigning Chores
-All logged in users should be able to indicate that they have completed a chore, and admin users should be able to assign and unassign chores. In this chapter we will add those features to HouseRules
+All logged in users should be able to indicate that they have completed a chore, and admin users should be able to assign and unassign chores. In this exercise we will add those features to HouseRules
 
 ## Complete a Chore
 In the `ChoresList` component, add a button to each chore labeled `Complete`. Add an event listener to this button that creates a new `ChoreCompletion` for that chore. The user should be able to complete a chore even if they aren't assigned to it. Get the `userId` for the completion from `loggedInUser`. Nothing on the page changes when a chore is completed, so give the user some feedback after the request succeeds, such as a short confirmation message next to the chore. Make sure to add a function to the `choreManager` module rather than making the fetch call directly in your component!

@@ -1,5 +1,5 @@
 # Create the `DbContext` Class
-In this chapter we will create the class that is able to access a PostgreSQL database and seed the database with data. We will then create the database using the dotnet cli migration tool. 
+In this exercise we will create the class that is able to access a PostgreSQL database and seed the database with data. We will then create the database using the dotnet cli migration tool. 
 
 ## Adding a DbContext class
 Add a file to the main directory of the project called `CreekRiverDbContext.cs`. Paste the following code in it:
@@ -43,7 +43,7 @@ protected override void OnModelCreating(ModelBuilder modelBuilder)
 This method introduces a number of new topics:
 
 1. This is the first use in the course of the _access modifier_ `protected`. Up until now, you have made all of your classes and properties `public`, meaning that they are accessible anywhere in the code that you can reference the class or a property of the class. `protected`, in contrast, means that the method can only be called from code _inside the class itself_, or by any class that inherits it. This is a form of _encapsulation_, which means keeping code that is only safe or useful to use inside a particular context inaccessible to other parts of the program. We will see why this is important later. 
-1. `override` indicates that `OnModelCreating` is actually replacing a method of the same name that is inherited from the `DbContext` class. Such methods, like the one in the `DbContext` class, are marked with the `virtual` keyword. See the extra chapters for a deeper dive on `override`. 
+1. `override` indicates that `OnModelCreating` is actually replacing a method of the same name that is inherited from the `DbContext` class. Such methods, like the one in the `DbContext` class, are marked with the `virtual` keyword. See the extra exercises for a deeper dive on `override`. 
 1. The rest of the code in this method will check - every time we create or update the database schema - whether this data is in the database or not, and will attempt to add it if it doesn't find it all. This is very useful for seeding the database when it is created for the first time with test data. 
 
 ## Adding more data
@@ -94,7 +94,7 @@ We are ready to actually run the tool that will create our PostgreSQL database f
 1. If everything goes well, you should now have a database ready to query! Open pgAdmin, and take a look at the database that EF Core created.
 
 ## ✍️ Reflections
-1. We introduced _many_ new terms and concepts related to Object-Oriented Programming (OOP) in this chapter, such as:
+1. We introduced _many_ new terms and concepts related to Object-Oriented Programming (OOP) in this exercise, such as:
     - inheritance
     - constructors
     - access modifiers
@@ -102,9 +102,9 @@ We are ready to actually run the tool that will create our PostgreSQL database f
     - base class (also called parent class)
     - encapsulation
     
-    There are a number of extra chapters with exercises to enhance your understanding of these terms and how they work in C#/.NET. Unlike most explorer chapters in this course, these should be considered high priority material for you to cover. You are responsible for these terms and what they mean. If any of them are unclear after working through the explorer chapter exercises, write down your questions to talk to an instructor about them. 
+    There are a number of extra exercises with exercises to enhance your understanding of these terms and how they work in C#/.NET. Unlike most explorer exercises in this course, these should be considered high priority material for you to cover. You are responsible for these terms and what they mean. If any of them are unclear after working through the explorer exercise exercises, write down your questions to talk to an instructor about them. 
 
-1. This is another point in the course where it can feel like the code is getting increasingly abstract. More and more of the work is being done for you by yet another framework, Entity Framework Core. Although this chapter required a lot of explanation, the total amount of code written to get it working was fairly minimal.  You only need a high-level understanding about what each piece does. Write down a few sentences describing what each of the following is, and what they do (Googling or querying an LLM may help as well!). If you want, check with a colleague or an instructor to check your own understanding:
+1. This is another point in the course where it can feel like the code is getting increasingly abstract. More and more of the work is being done for you by yet another framework, Entity Framework Core. Although this exercise required a lot of explanation, the total amount of code written to get it working was fairly minimal.  You only need a high-level understanding about what each piece does. Write down a few sentences describing what each of the following is, and what they do (Googling or querying an LLM may help as well!). If you want, check with a colleague or an instructor to check your own understanding:
     - Entity Framework Core
     - DbContext
     - DbSet

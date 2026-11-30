@@ -10,7 +10,7 @@ Take a look at the code that was created by the template:
 ``` csharp
 Console.WriteLine("Hello World!");
 ```
-When we ran this code in the last chapter, the program printed "Hello World!" to the terminal and ended the program (console and terminal mean the same thing for these purposes). You've interacted with the console in your browser when you ran JS code in it, and this is the same, but your terminal is the console for this program, because the program is running in your terminal, not in the browser. 
+When we ran this code in the last exercise, the program printed "Hello World!" to the terminal and ended the program (console and terminal mean the same thing for these purposes). You've interacted with the console in your browser when you ran JS code in it, and this is the same, but your terminal is the console for this program, because the program is running in your terminal, not in the browser. 
 
 1. Change the program so that it prints "Welcome to Thrown for a Loop!" to the terminal instead of "Hello World!". 
 1. Go back to your terminal and run `dotnet run`.  You should run this command from whatever directory the `ThrownForALoop.csproj` file is in (just like NPM commands need to be issued from whatever directory `package.json` is in)

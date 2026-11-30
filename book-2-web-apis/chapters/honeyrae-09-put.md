@@ -1,5 +1,5 @@
 # Assigning and Completing Tickets
-In this chapter we will add an endpoint to update a service ticket, as well as create a separate endpoint for completing a ticket.
+In this exercise we will add an endpoint to update a service ticket, as well as create a separate endpoint for completing a ticket.
 
 ## Updating a service ticket
 
@@ -70,7 +70,7 @@ ticketToComplete.DateCompleted = DateTime.Today;
 Pick an incomplete ticket, and use Yaak to make a request to this endpoint, and then check the data with a `GET` to confirm that it works!
 
 ## Additional Challenges
-This is the end of the Honey Rae's API walk-through. If you would like to explore using this API to serve data to a front-end client, look in the explorer chapters. There is also a chapter there to add additional endpoints to this API that require more complex logic. In addition to practicing with endpoints, they are good algorithmic practice. 
+This is the end of the Honey Rae's API walk-through. If you would like to explore using this API to serve data to a front-end client, look in the explorer exercises. There is also an exercise there to add additional endpoints to this API that require more complex logic. In addition to practicing with endpoints, they are good algorithmic practice. 
 
 Up Next: [Adding a Client to Honey Rae's API](./honeyrae-10-client-cors.md)
 

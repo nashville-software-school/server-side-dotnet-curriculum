@@ -1,5 +1,5 @@
 # Managing Employee Roles
-Most applications that have users need to manage what those users can do. Some users need admin privileges, while others may not need access to see everything, let alone edit anything (read-only access). This chapter will demonstrate a strategy for managing and using a role-based access control (RBAC). 
+Most applications that have users need to manage what those users can do. Some users need admin privileges, while others may not need access to see everything, let alone edit anything (read-only access). This exercise will demonstrate a strategy for managing and using a role-based access control (RBAC). 
 
 ## The `AuthorizedRoute` component
 Most of the route elements in the application are going to be wrapped with the `AuthorizedRoute` component that has been created for this repository. The component accepts an array of role names as a prop, and will check if the logged-in user has any of those roles. if `all` is provided as another option, as in `<AuthorizedRoute roles={["Admin", "Employee"]} all>`, then the `AuthorizedRoute` will only allow access if _all_ of the listed roles are true of the logged-in user. If no roles are provided, the user must merely be logged in to view the route. 
@@ -135,7 +135,7 @@ public IActionResult GetWithRoles()
 }
 ```
 - This is a very inefficient way to do this query, but better solutions require a level of complexity that is not necessary right now. The query gets user profiles, then searches for user roles associated with the profile, and maps each of those to role names.
-- Notice this projects into `UserProfileDTO`, not the `UserProfile` entity, same reason as `Me()` and `UserProfileController.Get()` back in the Auth chapter: `Email`, `UserName`, and `Roles` aren't columns on `UserProfile` itself.
+- Notice this projects into `UserProfileDTO`, not the `UserProfile` entity, same reason as `Me()` and `UserProfileController.Get()` back in the Auth exercise: `Email`, `UserName`, and `Roles` aren't columns on `UserProfile` itself.
 
 The `promote` and `demote` functions currently only log to the console, but the component should be viewable now. Test it to see if admins have a demote button, and non-admins have a promote button (you might have to register a few more users). Use the console to check that the buttons work.
 
@@ -238,6 +238,6 @@ To test promotion, promote a user, then log in as that user. To test demotion, l
 
 This is a real tradeoff in role-based access control. Checking roles from the cookie means the API doesn't have to query the database on every request, but it also means role changes are delayed. Applications that need changes to take effect immediately (for example, to lock out a fired employee) have to add extra checks against the database, which is beyond the scope of this course.
 
-The code in this chapter is complex, and you only are responsible for knowing how to use the `Authorize` attribute to protect an endpoint based on roles.
+The code in this exercise is complex, and you only are responsible for knowing how to use the `Authorize` attribute to protect an endpoint based on roles.
 
 This is the end of Bianca's Bike Shop. Head back to the [book 4 table of contents](../README.md) to see what's next.

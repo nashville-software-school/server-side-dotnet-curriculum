@@ -29,7 +29,7 @@ This book focuses on creating web APIs using a broader range of tools and techno
 |12|[Employees](./chapters/biancas-12-employee-roles.md)<br><sub style="font-size: 0.85rem;">#IdentityRole</sub>|||
 
 
-|:compass: Explorer Chapters|
+|:compass: Explorer Exercises|
 |-|
 |Unit Testing|
 |:car:[Interfaces](./chapters/explorer-interfaces-01-intro.md)|

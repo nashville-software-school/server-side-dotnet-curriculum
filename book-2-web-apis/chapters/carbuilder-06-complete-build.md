@@ -1,5 +1,5 @@
 # Adding functionality: Completing a Build
-In this chapter you will add a button to the custom orders displayed in the front end to mark the order as fulfilled. This chapter's main learning objective is to understand the workflow for adding a feature to a full-stack project (where you have both a front end app and a a custom web API).
+In this exercise you will add a button to the custom orders displayed in the front end to mark the order as fulfilled. This exercise's main learning objective is to understand the workflow for adding a feature to a full-stack project (where you have both a front end app and a a custom web API).
 
 ## Adding a button to the order items
 Add a button to the `section` tag that holds an order in the `Orders` component: 

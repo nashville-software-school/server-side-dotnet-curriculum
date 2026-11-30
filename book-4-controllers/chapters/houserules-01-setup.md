@@ -72,7 +72,7 @@ This project does not include template code, so there is some additional setup r
     );
     ```
 1. Replace the code in `App.jsx` with the code from Bianca's Bikes
-1. Copy `ApplicationViews.jsx` from Bianca's Bikes to the House Rules `components` directory. Remove the `bikes`, `workorders`, and `employees` routes. The `index` route still renders `<Bikes />`, so replace it with a placeholder like `<p>Home</p>` for now (you'll build a real `Home` component in a later chapter), and delete the `Bikes` import at the top of the file. Delete the imports for any other Bianca's components you removed routes for, too. 
+1. Copy `ApplicationViews.jsx` from Bianca's Bikes to the House Rules `components` directory. Remove the `bikes`, `workorders`, and `employees` routes. The `index` route still renders `<Bikes />`, so replace it with a placeholder like `<p>Home</p>` for now (you'll build a real `Home` component in a later exercise), and delete the `Bikes` import at the top of the file. Delete the imports for any other Bianca's components you removed routes for, too. 
 1. Create a `NavBar.jsx` component in the `components` directory with the following code:
     ``` javascript
     import { useState } from "react";

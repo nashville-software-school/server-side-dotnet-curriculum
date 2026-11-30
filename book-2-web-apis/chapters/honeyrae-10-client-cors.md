@@ -1,5 +1,5 @@
 # Adding a Client to Honey Rae's API
-In this chapter we will connect a front-end client to `HoneyRaesAPI`, and use that connection to learn about CORS, a browser security feature that you are about to run into for the first time.
+In this exercise we will connect a front-end client to `HoneyRaesAPI`, and use that connection to learn about CORS, a browser security feature that you are about to run into for the first time.
 
 ## Setting up the client
 1. Use [this](https://github.com/nss-group-projects/dotnet-honey-rae-client) template to create your own repo, and clone it locally.
@@ -67,7 +67,7 @@ Because the browser only ever talks to the dev server (its own origin), it never
 ## When the proxy isn't enough
 The proxy is a great solution here because you, the developer, control both halves of the setup: the client's dev server and the API you're forwarding to. But that won't always be true. Once this application is deployed, or if you're building an API that needs to serve requests from a client you don't control the dev server for (a mobile app, or a completely different website, for example), there won't be a proxy standing between the browser and your API to hide the cross-origin request. At that point, the API itself has to tell the browser which origins are allowed to read its responses.
 
-Back in the first chapter of this book, we introduced this code in `Program.cs`, and mentioned that we'd be coming back to edit it later:
+Back in the first exercise of this book, we introduced this code in `Program.cs`, and mentioned that we'd be coming back to edit it later:
 ```csharp
 if (app.Environment.IsDevelopment())
 {

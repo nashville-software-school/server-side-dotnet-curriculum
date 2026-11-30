@@ -1,5 +1,5 @@
 # Implementing the rest of the GET endpoints
-In this chapter we will:
+In this exercise we will:
 1. Add the GET endpoints for employees and customers
 1. Deal with unexpected user input
 1. Include related data from other entities in data output
@@ -162,7 +162,7 @@ Is there any other place this same problem is happening? Take a look at the rest
 
 ## ✍️ Reflections
 1. <small>By now you've probably noticed that the way we are coding is very different. _Most_ of the functionality of the application is abstracted away from us by a few lines of code in `Program.cs` that end with `app.Run()`. We add a few lines here and there, and suddenly we have a new endpoint to get data from our database. We didn't have to think about starting a server to listen on a port, or how to start the application that will call the functions we are writing to handle responses. We don't have to think about how to send the responses back either! This is the power of a framework like ASP.NET: taking care of common but complicated needs so we can focus on the business logic. This comes with frustrations too, though: it feels like you understand less and less of what's going on (a lot of it is "magic"). This is normal! As you work with these tools more, you can start learning more about _how_ they work, but for now focus on learning how to _implement_ the parts of the framework you need to do the work you need to do. Are there other questions you have about what the framework is doing for us? Write them down and ask an instructor, and they can help you figure out what you need to understand now, and what can wait until later! </small>
-1. <small> The framework takes a lot of work out of our hands, but we actually now have a lot _more_ control than we did when using JSON Server. In this chapter, we added the same functionality that we would have had to use `_embed` and `_expand` to do with JSON Server. Now though, our client can just make a request to `/employees/1` instead of `/employees/1?_embed=servicetickets` to get the same data. Can you think of other types of more tailor-made `GET` endpoints that `HoneyRaesAPI` could use (like, for example, getting all open service tickets)? </small>
+1. <small> The framework takes a lot of work out of our hands, but we actually now have a lot _more_ control than we did when using JSON Server. In this exercise, we added the same functionality that we would have had to use `_embed` and `_expand` to do with JSON Server. Now though, our client can just make a request to `/employees/1` instead of `/employees/1?_embed=servicetickets` to get the same data. Can you think of other types of more tailor-made `GET` endpoints that `HoneyRaesAPI` could use (like, for example, getting all open service tickets)? </small>
 
 Up Next: [Filtering Service Tickets with Query String Params](./honeyrae-06-query-string.md)
 

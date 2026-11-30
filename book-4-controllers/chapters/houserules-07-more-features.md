@@ -1,7 +1,7 @@
 # More Features for House Rules
 
 ## Updating a Chore
-Add an edit form to the `ChoreDetails` component that updates the chore's name, difficulty, and frequency. Keep the assignment checkboxes from the previous chapter. After submitting the form, the handler should trigger a navigation back to the chores list view. 
+Add an edit form to the `ChoreDetails` component that updates the chore's name, difficulty, and frequency. Keep the assignment checkboxes from the previous exercise. After submitting the form, the handler should trigger a navigation back to the chores list view. 
 
 ## Highlighting Overdue Chores
 Once a chore has not been completed for as many days as its `ChoreFrequencyDays` it is time to do the chore again! Update the application so that overdue chores' names are red in the `ChoresList` so that users will be aware that they need attending to. To complete this feature, you may find it useful to:

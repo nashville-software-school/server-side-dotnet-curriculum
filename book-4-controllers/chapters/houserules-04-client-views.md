@@ -1,5 +1,5 @@
 # Building Basic Client Views
-In this chapter we will create React components that use the endpoints we created in the previous chapters. 
+In this exercise we will create React components that use the endpoints we created in the previous exercises. 
 
 ## Home Page
 1. Create a component called `Home` that will display a landing page welcoming logged in users. You can design it however you like. 

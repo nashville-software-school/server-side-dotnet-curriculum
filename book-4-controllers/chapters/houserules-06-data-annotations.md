@@ -1,5 +1,5 @@
 # Data Validation with Data Annotations
-You've already seen how Data Annotations validate incoming data in [Bianca's Bikes](./biancas-10-validation.md) — `[MaxLength]` on a property, the automatic `400` response from `[ApiController]`, and displaying the `errors` from that response in the client. This chapter is practice applying that same pattern to House Rules. If any of it feels unfamiliar, go back and reread that chapter first.
+You've already seen how Data Annotations validate incoming data in [Bianca's Bikes](./biancas-10-validation.md) — `[MaxLength]` on a property, the automatic `400` response from `[ApiController]`, and displaying the `errors` from that response in the client. This exercise is practice applying that same pattern to House Rules. If any of it feels unfamiliar, go back and reread that exercise first.
 
 ## Instructions
 1. Restrict `Chore.Name` (and `ChoreDTO.Name`, if you have one) to a maximum length of 100 characters, with a custom `ErrorMessage`.
@@ -17,7 +17,7 @@ An example of what a failed request's response body looks like. This screenshot 
 ## Practice
 1. Enforce a minimum `ChoreFrequencyDays` of 1, and a maximum of 14.
     - bonus challenge: use the [datalist](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/number#offering_suggested_values) element to suggest 1, 3, 7, 10, and 14 as options (note that this will have no effect on the allowed values on the server side)
-1. If you completed the practice at the end of Bianca's validation chapter, the `RegistrationDTO` and `Register` component you copied already validate `Email` and `UserName` and display the errors. (If you didn't, add `[EmailAddress]` to `Email` and `[Required]` and `[MaxLength(50)]` to `UserName` now.) Add `[Required]` to the remaining registration fields, `FirstName`, `LastName`, and `Address`, with custom error messages, and test that registering with any of them left empty shows an error.
+1. If you completed the practice at the end of Bianca's validation exercise, the `RegistrationDTO` and `Register` component you copied already validate `Email` and `UserName` and display the errors. (If you didn't, add `[EmailAddress]` to `Email` and `[Required]` and `[MaxLength(50)]` to `UserName` now.) Add `[Required]` to the remaining registration fields, `FirstName`, `LastName`, and `Address`, with custom error messages, and test that registering with any of them left empty shows an error.
 1. You added `[Required]` to `Chore.Name` when you built the model, to make the column `NOT NULL`. Like `Description` in Bianca's Bikes, it's already doing its other job too, rejecting submissions with an empty name. Give it a custom `ErrorMessage` and test creating a chore with no name. You don't need `[Required]` on `Difficulty` or `ChoreFrequencyDays`: an `int` can't be null, so a missing value becomes `0`, and it's your `[Range]` attributes that reject it.
 
 Up Next: [More features for House Rules](./houserules-07-more-features.md)

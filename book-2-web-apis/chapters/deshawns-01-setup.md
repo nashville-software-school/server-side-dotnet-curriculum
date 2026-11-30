@@ -7,7 +7,7 @@ In this project you will have the opportunity to build a full stack application 
     > :bulb: If your cohort is using .NET 10, check the **Include all branches** checkbox before clicking "Create repository." After cloning, run `git checkout net10` to switch onto the .NET 10 version of the project before continuing — see that branch's README for what's different.
 1. The React app is in a folder called `client`. Navigate to that directory and run `npm install`
 1. Start the API with the VS Code debugger. 
-    > :bulb: Did Swagger just open on its own in a browser tab? That's the `.vscode` folder in this project doing exactly what it's configured to do — more on that further down in this chapter.
+    > :bulb: Did Swagger just open on its own in a browser tab? That's the `.vscode` folder in this project doing exactly what it's configured to do — more on that further down in this exercise.
 1. In the `client` directory, run `npm run dev` to start the React App. 
 1. Explore the codebase to see what is there. Pay particular attention to `index.jsx`, `apiManager.js`, and `App.jsx`. Write down any questions you have so that you can ask a colleague or your instructors. 
 
@@ -53,7 +53,7 @@ Finally, in the `.vscode` folder the `launch.json` file contains more configurat
 ``` json
 "uriFormat": "%s/swagger/index.html"
 ```
-in the `serverReadyAction` section automaticaly opens Swagger (a tool for documenting and testing APIs) in a browser tab. See [this](./explorer-honeyrae-03-open-api.md) chapter for more information.  
+in the `serverReadyAction` section automaticaly opens Swagger (a tool for documenting and testing APIs) in a browser tab. See [this](./explorer-honeyrae-03-open-api.md) exercise for more information.  
 
 That's it for the tour of the application! It's time to start coding... oh wait. No! It's time to start planning!
 

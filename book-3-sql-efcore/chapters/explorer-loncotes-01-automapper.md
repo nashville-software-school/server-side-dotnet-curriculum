@@ -33,7 +33,7 @@ Here's an example of our theoretical `Map` method in use:
 MaterialDTO material = Map<MaterialDTO, Material>(inputMaterialObject);
 ```
 
-We could implement code to do this on our own. But someone else already did, when they wrote `AutoMapper`! The rest of this chapter is a demo on implementing AutoMapper in Loncotes County Library.
+We could implement code to do this on our own. But someone else already did, when they wrote `AutoMapper`! The rest of this exercise is a demo on implementing AutoMapper in Loncotes County Library.
 
 ## Setup
 1. Install AutoMapper (run this command in the same directory as the `csproj` file for Loncotes County Library)

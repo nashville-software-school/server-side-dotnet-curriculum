@@ -1,5 +1,5 @@
 # Booking a Reservation and Cancelling
-In this chapter you will add endpoints to create a reservation and cancel a reservation. Additionally, you will explore one way to handle bad input from the user. 
+In this exercise you will add endpoints to create a reservation and cancel a reservation. Additionally, you will explore one way to handle bad input from the user. 
 
 # Creating a Reservation
 
@@ -39,7 +39,7 @@ In this chapter you will add endpoints to create a reservation and cancel a rese
         return Results.BadRequest("Invalid data submitted");
     }
     ```
-1. Test the endpoint again to make sure that the logic works. We have not yet exhausted the edge cases that could break this endpoint. See if you can come up with some more! Do you have ideas about how to fix them? Try [this explorer chapter](./explorer-creekriver-01-reservation-validation.md) if you want to see some of them. 
+1. Test the endpoint again to make sure that the logic works. We have not yet exhausted the edge cases that could break this endpoint. See if you can come up with some more! Do you have ideas about how to fix them? Try [this explorer exercise](./explorer-creekriver-01-reservation-validation.md) if you want to see some of them. 
 
 ## Cancelling a Reservation
 Guests cancel reservations sometimes, so we need a way to handle that. Deleting the row outright, the way you did for a campsite, would work, but it would also erase any record that the reservation ever existed. For a booking history, that's usually not what you want, you'd rather be able to say "this reservation was cancelled" than have no record of it at all. Instead of removing the row, let's just mark it as cancelled. This is called a _soft delete_: rather than using `Remove`, we flag a row as inactive (or, in this case, cancelled) and leave it in the database.

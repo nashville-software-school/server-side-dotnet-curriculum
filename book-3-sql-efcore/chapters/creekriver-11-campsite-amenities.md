@@ -1,5 +1,5 @@
 # Implementing Campsite Amenities
-In this chapter we will implement the simpler of the two features from the last chapter: a many-to-many relationship, with no payload, between `Campsite` and a new `Amenity` entity.
+In this exercise we will implement the simpler of the two features from the last exercise: a many-to-many relationship, with no payload, between `Campsite` and a new `Amenity` entity.
 
 ## Adding the `Amenity` model
 Add an `Amenity.cs` file to the `Models` folder:

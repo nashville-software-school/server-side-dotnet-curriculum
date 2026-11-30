@@ -1,5 +1,5 @@
 # :tent: More Data Validation For Reservations
-In this chapter you will add logic to the reservation create handler to validate the reservation data
+In this exercise you will add logic to the reservation create handler to validate the reservation data
 
 ## CheckinDate is after CheckoutDate
 [Time only moves forward](https://youtu.be/yKbJ9leUNDE), so it doesn't make sense for the CheckinDate to be after the CheckoutDate. Let's add some logic to our handler to make sure such a reservation could never be made. Add this before the `try` in `POST /api/reservations`:

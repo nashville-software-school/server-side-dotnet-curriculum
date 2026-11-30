@@ -1,5 +1,5 @@
 # Getting campsites
-In this chapter you will use EF Core to query the PostgreSQL database for campsite, as we as get a single campsite by `Id` with its related data. 
+In this exercise you will use EF Core to query the PostgreSQL database for campsite, as we as get a single campsite by `Id` with its related data. 
 
 ## Getting all campsites
 1. Remove all of the weather forecast related code from `Program.cs` as we have done in previous projects

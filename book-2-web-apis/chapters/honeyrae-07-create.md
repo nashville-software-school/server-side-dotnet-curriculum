@@ -1,5 +1,5 @@
 # Creating a `ServiceTicket`
-In this chapter we will add an endpoint to post new service tickets to the database.
+In this exercise we will add an endpoint to post new service tickets to the database.
 
 ## Creating the endpoint
 

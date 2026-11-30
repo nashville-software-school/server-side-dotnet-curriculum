@@ -62,7 +62,7 @@ Joe provided us with a draft menu to help build our data model:
 
 ---
 
-> :bulb: `Pizza` and `Topping` are a many-to-many relationship, the same shape as Creek River's campsites and amenities. Use [that chapter](../../book-3-sql-efcore/chapters/creekriver-11-campsite-amenities.md) as a reference for the pattern, not a script to copy. The order total is a calculated property, like the ones in [Creek River](../../book-3-sql-efcore/chapters/creekriver-09-calculated.md). Notice that the menu's prices depend on the size, the number of toppings, and whether the order is for delivery, so your data model needs to store everything that total depends on.
+> :bulb: `Pizza` and `Topping` are a many-to-many relationship, the same shape as Creek River's campsites and amenities. Use [that exercise](../../book-3-sql-efcore/chapters/creekriver-11-campsite-amenities.md) as a reference for the pattern, not a script to copy. The order total is a calculated property, like the ones in [Creek River](../../book-3-sql-efcore/chapters/creekriver-09-calculated.md). Notice that the menu's prices depend on the size, the number of toppings, and whether the order is for delivery, so your data model needs to store everything that total depends on.
 
 ## Application Requirements
 Only employees will use this system as logged on users. They need to be able to:

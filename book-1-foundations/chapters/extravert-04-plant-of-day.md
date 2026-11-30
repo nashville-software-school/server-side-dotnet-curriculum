@@ -1,5 +1,5 @@
 # Plant of the Day
-In this chapter you will add a feature to let the user see a random "Plant of the Day" to highlight for users of the app. 
+In this exercise you will add a feature to let the user see a random "Plant of the Day" to highlight for users of the app. 
 
 ## Getting a Random Number
 You can use a `Random` object to generate random numbers for you in a given range. Creating such an object is fairly straightforward:

@@ -1,5 +1,5 @@
 # Lists
-In this chapter we will store our products inside a `List` instead of a string. 
+In this exercise we will store our products inside a `List` instead of a string. 
 
 Learning Objectives:
 1. Declaring and initializing variables with the `List<T>` type

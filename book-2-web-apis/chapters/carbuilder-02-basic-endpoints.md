@@ -1,6 +1,6 @@
 # Basic CarBuilder Endpoints
 
-In this chapter you will create the basic endpoints needed for the functionality of the car builder app.
+In this exercise you will create the basic endpoints needed for the functionality of the car builder app.
 
 Implement the following:
 
@@ -12,7 +12,7 @@ Each of these options collections requires a `GET` endpoint to fetch all of the 
 
 ## `/api/orders`
 
-1. Create an endpoint that gets all orders. You'll come back to add related option data to this endpoint in a later chapter, for now it just needs to return the collection.
+1. Create an endpoint that gets all orders. You'll come back to add related option data to this endpoint in a later exercise, for now it just needs to return the collection.
 1. Create another endpoint that [creates an order](./honeyrae-07-create.md#creating-a-serviceticket) and adds it to the orders collection.
    - It needs to use the `POST` HTTP method, and should expect an order object in the JSON body of the HTTP request
    - Configure this endpoint to [add the `Timestamp`](./honeyrae-09-put.md#creating-a-custom-endpoint-to-complete-a-ticket) to the order on the server-side using `DateTime.Now`.

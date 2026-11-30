@@ -1,5 +1,5 @@
 # Filtering `ServiceTicket`s with Query String Params
-In this chapter we will add the ability to filter service tickets by their completion status, using a query string param, and finally answer the question we left hanging at the end of the last chapter: how do we build a more tailor-made `GET` endpoint, like one for getting all open service tickets?
+In this exercise we will add the ability to filter service tickets by their completion status, using a query string param, and finally answer the question we left hanging at the end of the last exercise: how do we build a more tailor-made `GET` endpoint, like one for getting all open service tickets?
 
 ## Query string params
 Query string params allow us to pass data to an endpoint as part of the url that is sent to the server. A request can have multiple params in it, which always come after the `?` at the end of a url. Consider this request url:

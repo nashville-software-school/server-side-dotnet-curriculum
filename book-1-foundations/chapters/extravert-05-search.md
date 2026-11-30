@@ -1,6 +1,6 @@
 # Search for Plants by Light Needs
 
-In this chapter you will add a feature to ExtraVert that allows a user to search for plants by light needs in case they have a darker apartment and need plants that will do well in low light.
+In this exercise you will add a feature to ExtraVert that allows a user to search for plants by light needs in case they have a darker apartment and need plants that will do well in low light.
 
 ## Add an option
 

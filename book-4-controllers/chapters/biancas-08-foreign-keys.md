@@ -59,6 +59,6 @@ public IActionResult GetIncompleteWorkOrders()
 ```
 Test the endpoint again. Each work order in the response will now have both a `mechanicUserProfile` property (`null` if no mechanic is assigned yet) and an `initiatedByUserProfile` property (always populated, since every work order has to have been opened by someone).
 
-Notice that nothing sets `InitiatedByUserProfileId` yet when a new work order gets created. We'll take care of that in the next chapter.
+Notice that nothing sets `InitiatedByUserProfileId` yet when a new work order gets created. We'll take care of that in the next exercise.
 
 Up Next: [Creating a Work Order](./biancas-09-create-work-order.md)

@@ -1,5 +1,5 @@
 # :football: :curly_loop: Datetimes in Depth
-In this explorer chapter, we will add more features to Thrown For a Loop relating to Datetimes. This chapter assumes you have already learned the new concepts in Reductio & Absurdum, so make sure you finish the main table before coming to this chapter. 
+In this explorer exercise, we will add more features to Thrown For a Loop relating to Datetimes. This exercise assumes you have already learned the new concepts in Reductio & Absurdum, so make sure you finish the main table before coming to this exercise. 
 
 ## Adding more data properties to the `Product` class
 

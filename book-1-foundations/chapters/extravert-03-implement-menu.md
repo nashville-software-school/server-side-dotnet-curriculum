@@ -1,5 +1,5 @@
 # Implementing the Main Menu Options
-In this chapter you will implement the logic for each of the options in the menu. For each option, create a method to contain all of the logic for it to work. Then, you can replace the `throw new NotImplementedException()` for each by calling the method that performs that options behavior (you're now _implementing_ the option, so you don't need to throw the warning exception anymore). When you finish each feature, test it before moving on to the next one. 
+In this exercise you will implement the logic for each of the options in the menu. For each option, create a method to contain all of the logic for it to work. Then, you can replace the `throw new NotImplementedException()` for each by calling the method that performs that options behavior (you're now _implementing_ the option, so you don't need to throw the warning exception anymore). When you finish each feature, test it before moving on to the next one. 
 
 ## Display all Plants
 When the user chooses this option, all of the plants in the database should be listed one per-line, with the following format: 

@@ -1,5 +1,5 @@
 # Assign and Complete Work Orders
-In this chapter we will add to the `WorkOrderList` component to allow users to assign work orders to mechanics or mark the work order as complete. 
+In this exercise we will add to the `WorkOrderList` component to allow users to assign work orders to mechanics or mark the work order as complete. 
 
 ## Update `WorkOrderList`
 The `Actions` column is currently empty in the table of work orders. The `Mechanic` column just displays a mechanic if there is one. First, update the `reactstrap` import at the top of the file to include `Button` and `Input`:
@@ -49,7 +49,7 @@ const assignMechanic = (workOrder, mechanicId) => {
 ```
 
 ### Getting mechanics
-The `WorkOrderList` needs to get all of the employees so that `mechanics` above will have a value. The `UserProfileController` already has a `Get` endpoint that returns every user profile, but back in the Auth chapter you saw that it's protected with `[Authorize(Roles = "Admin")]`, because it's meant for managing employees. Any employee should be able to assign a mechanic to a work order, not only admins, so the list of mechanics needs its own endpoint that only requires a logged-in user.
+The `WorkOrderList` needs to get all of the employees so that `mechanics` above will have a value. The `UserProfileController` already has a `Get` endpoint that returns every user profile, but back in the Auth exercise you saw that it's protected with `[Authorize(Roles = "Admin")]`, because it's meant for managing employees. Any employee should be able to assign a mechanic to a work order, not only admins, so the list of mechanics needs its own endpoint that only requires a logged-in user.
 
 Add this endpoint to the `UserProfileController`:
 >UserProfileController.cs

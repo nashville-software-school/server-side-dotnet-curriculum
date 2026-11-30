@@ -1,5 +1,5 @@
 # Book 2 - An Introduction to Web APIs
-The purpose of this book is to provide a conceptual introduction to building Web APIs with ASP.NET Core and modeling data in C#/.NET. Any additional installations for this book are included in the chapter instructions.
+The purpose of this book is to provide a conceptual introduction to building Web APIs with ASP.NET Core and modeling data in C#/.NET. Any additional installations for this book are included in the exercise instructions.
 
 ## Learning Objectives
 1. Debugging C# in VS Code
@@ -40,7 +40,7 @@ The purpose of this book is to provide a conceptual introduction to building Web
 
 ## 🔍 Additional Materials
 
-|:compass: Explorer Chapters (after you finish the self assessment or are otherwise waiting)|
+|:compass: Explorer Exercises (after you finish the self assessment or are otherwise waiting)|
 |--|
 |🍯 💻 [Adding More Endpoints to HoneyRae's](./chapters/explorer-honeyrae-01-more-endpoints.md)|
 |🍯 💻 [Building Out the HoneyRae's Client](./chapters/explorer-honeyrae-02-client.md)|

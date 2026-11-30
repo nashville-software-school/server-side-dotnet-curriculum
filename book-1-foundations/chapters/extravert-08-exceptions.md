@@ -1,6 +1,6 @@
 # Handling Unexpected Data
 
-In this chapter will will handle when a user inputs invalid date data
+In this exercise we will handle when a user inputs invalid date data
 
 ## Bug Report :bug:
 
