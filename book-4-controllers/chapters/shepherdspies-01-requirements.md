@@ -85,7 +85,7 @@ You will not be able to complete this project efficiently without proper plannin
 
 1. Use the project requirements to create user stories for the features that you will need to build in this application. Use the format that you were introduced to in [DeShawn's Dog Walking](../../book-2-web-apis/chapters/deshawns-02-user-stories.md).
 
-1. Create an empty Github repository for this project:
+1. Create an empty GitHub repository for this project:
     - Add all of the user stories as issues to the repo
     - create a GH project board, and add all of the issues to it.
 

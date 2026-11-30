@@ -57,7 +57,7 @@ If you see a directory listed (it should be the same one we just added to the `P
 1. Download the script by: 
     - making a folder called `PoemsByKids` in `~/workspace/sql`
     - clicking on [this](../../assets/pokipostgres.sql) link
-    - clicking the "Raw" button in the Github interface
+    - clicking the "Raw" button in the GitHub interface
     - right-clicking and choosing "Save As".
     - saving the file in `~/workspace/sql/PoemsByKids` as `poki.sql`
 1. open a terminal and navigate to `~/workspace/sql/PoemsByKids`

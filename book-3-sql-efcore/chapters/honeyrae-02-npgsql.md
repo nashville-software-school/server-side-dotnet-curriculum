@@ -57,7 +57,7 @@ Yes, that is a lot of new code. It has been commented extensively to explain eac
 
 First, to get this out of the way, you don't need to understand how your application gets and maintains a connection to the SQL database server. It just does. Think of an `NpgsqlConnection` object as a tunnel to send messages back and forth between the database server and your web API. The _connection string_ is very similar to a URL: it is an address where the SQL connection can find the database, just like a URL lets us find a website. The connection string also provides credentials to restrict access to users. 
 
-> IMPORTANT: As you can see, connections strings can contain sensitive data like passwords. This is the last time in this course you will see a connection string in a file that you would push to Github. You will learn how to keep these secrets out of your code later in this book! 
+> IMPORTANT: As you can see, connections strings can contain sensitive data like passwords. This is the last time in this course you will see a connection string in a file that you would push to GitHub. You will learn how to keep these secrets out of your code later in this book! 
 
 One of the things you can do with connections is create SQL commands. The text of those commands will look just like a SQL query. One of the things you can do with commands is _execute_ them with the `ExecuteReader` method. That method returns a `DataReader` object, which gives you access to all the data that the query produced. 
 

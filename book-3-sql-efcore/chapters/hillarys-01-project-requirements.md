@@ -23,7 +23,7 @@ Hillary needs the ability to add new customers and stylists to her system. Occas
 
 1. Use the notes above to create user stories for the features that you will need to build in this application. Use the format that you were introduced to in DeShawn's Dog Walking in the last book.
 
-1. Create a Github repository for this project:
+1. Create a GitHub repository for this project:
     - Use [this](https://github.com/nss-group-projects/dotnet-hillarys-react) template to create your own repo, and clone it locally
     - Add all of the user stories as issues to the repo
     - create a GH project board, and add all of the issues to it. 

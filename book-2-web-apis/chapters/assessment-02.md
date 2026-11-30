@@ -2,8 +2,8 @@
 Famously, it can take a while to bake a potato. But you want one _now_! Fortunately, Tuber Treats delivers delicious baked potato lunches on demand. To compete with their archrival, Spud Hub, they've asked you to build a new API to help coordinate deliveries. 
 
 ## Project Setup
-1. Request the Github Classroom link for the assignment from your instructor.
-1. Clone your new repo that Github classroom created to your local computer and open it in VS Code.
+1. Request the GitHub Classroom link for the assignment from your instructor.
+1. Clone your new repo that GitHub classroom created to your local computer and open it in VS Code.
 1. For the rest of these instructions, the files will be referring to files inside the `TuberTreats` folder. You can look at the `TuberTreats.Tests` folder if you wish, but you do not need to modify any code there. 
 
 ## Entities

@@ -70,11 +70,11 @@ Create an ERD for this system. After you have built the ERD, check to make sure 
 ## Wireframes
 Create a wireframe for each of the user stories above. Some of them mention more than one view, and of course many of them share views. You can use whatever wireframing tool you are most comfortable with. 
 
-## Github
+## GitHub
 1. Create a project using the `Projects` tab in the repo (the button should be called `Link a Project`, use the arrow on the right of the button to choose `New Project`). 
 1. You will be prompted to choose a template - choose `Board`, and click `Create`.
 1. Rename the project `DeShawn's Dog Walking`. 
-1. Use the `Issues` tab in your repo in Github to create issue tickets for each use story. You can paste the user story in the description, but give the issue a good title. Link the wireframes relevant to that ticket in the description. On the right, you can choose to add the issue to a project. Choose the DeShawn's project you just created. 
+1. Use the `Issues` tab in your repo in GitHub to create issue tickets for each use story. You can paste the user story in the description, but give the issue a good title. Link the wireframes relevant to that ticket in the description. On the right, you can choose to add the issue to a project. Choose the DeShawn's project you just created. 
 1. Once an issue is created, the project settings on the right allow choosing which column of the project to put the issue into. Choose `Todo`. 
 1. Once all of the issues have been created, go back to the project board. Rearrange the issue tickets in the order that you think you should complete them, first on top. 
 
