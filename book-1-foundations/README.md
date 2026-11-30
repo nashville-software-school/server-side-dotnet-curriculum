@@ -82,6 +82,6 @@ Work you way down through these lessons, one at a time:
 
 |:test_tube: Projects|
 |--|
-|[Guessing Game](https://github.com/nashville-software-school/bangazon-inc/blob/main/book-1-orientation/chapters/GUESSING_GAME_EXERCISE.md)|
-|[Plan Your Heist](https://github.com/nashville-software-school/bangazon-inc/blob/server-side-curriculum/book-1-orientation/chapters/PLAN_YOUR_HEIST.md)|
+|[Guessing Game](./chapters/project-01-guessing-game.md)|
+|[Plan Your Heist](./chapters/project-02-plan-your-heist.md)|
 <!-- prettier-ignore-end -->

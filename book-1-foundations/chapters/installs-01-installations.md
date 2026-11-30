@@ -1,7 +1,7 @@
 # Foundations Installations
 
 ## Setting up a second computer
-If you are using a different computer for server side than you did for front end (or setting up Windows with Bootcamp on your Mac), you will need to do all of the front end installations first. They can be found [here](https://github.com/nashville-software-school/client-side-mastery/blob/master/book-0-installations/chapters/GETTING_STARTED_WINDOWS_C_SHARP.md).
+If you are using a different computer for server side than you did for front end (or setting up Windows with Bootcamp on your Mac), you will need to complete all of the installation steps from your front end course on that computer first.
 ## .NET 10 SDK
 The .NET SDK includes all of the command line tools you will need to build and run your .NET programs for the first part of the course. <br>
 Go to the [.NET 10 downloads page](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) and download the SDK installer for your OS (Windows, macOS Arm64 for M-series Macs, or macOS x64 for Intel Macs). 

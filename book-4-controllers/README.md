@@ -33,11 +33,11 @@ This book focuses on creating web APIs using a broader range of tools and techno
 |-|
 |Unit Testing|
 |:car:[Interfaces](./chapters/explorer-interfaces-01-intro.md)|
-|:car:[Generics](https://github.com/nashville-software-school/bangazon-inc/blob/server-side-curriculum/book-1-orientation/chapters/GENERICS_INTRO.md)|
-|:cat:[HttpClient](https://github.com/nashville-software-school/bangazon-inc/blob/server-side-curriculum/book-3-web-api/chapters/HTTPCLIENT.md)|
+|:car:[Generics](./chapters/explorer-generics-01-intro.md)|
+|:cat:[HttpClient](./chapters/explorer-httpclient-01-intro.md)|
 |:bike: Owner Profile|
 
 |:test_tube: Projects|
 |-|
-|[Heist II: Classy Heist](https://github.com/nashville-software-school/bangazon-inc/blob/server-side-curriculum/book-1-orientation/chapters/CLASSIC_HEIST.md)|
+|[Heist II: Classy Heist](./chapters/project-01-classy-heist.md)|
 |[Trestlesbridge Farms](https://github.com/nashville-software-school/Trestlebridge-Farms)|
