@@ -30,3 +30,5 @@ Create an endpoint to return completed tickets in order of the completion data, 
 
 ### 8. Prioritized Tickets (challenge)
 Create an endpoint to return all tickets that are incomplete, in order first by whether they are emergencies, then by whether they are assigned or not (unassigned first). 
+
+Head back to the [book 2 table of contents](../README.md) to see what's next.

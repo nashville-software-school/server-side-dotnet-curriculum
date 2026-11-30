@@ -55,3 +55,5 @@ Now that we have a clue what kind of security we're working with, we can try to 
 - Once the user enters a blank value for a crew member, we're ready to begin the heist. Each crew member should perform his/her skill on the bank. Afterwards, evaluate if the bank is secure. If not, the heist was a success! Print out a success message to the user. If the bank _does_ still have positive values for any of its security properties, the heist was a failure. Print out a failure message to the user.
 
 - If the heist was a success, print out a report of each members' take, along with how much money is left for yourself.
+
+Head back to the [book 4 table of contents](../README.md) to see what's next.

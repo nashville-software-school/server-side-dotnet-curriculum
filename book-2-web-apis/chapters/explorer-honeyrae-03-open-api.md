@@ -12,3 +12,5 @@ The Swagger UI is already running when we start up Honey Rae's API, but we want 
 1. Finally, open the `/servicetickets` POST endpoint. After clicking `Try it out` you will see a text input to provide the JSON for a new service ticket. You can erase the template code the UI provides, and add the JSON data for a new service ticket. Click `Execute`, and then check the GET endpoint to see that the ticket was added. 
 
 That's it! Try out some of the other endpoints to get more comfortable with the tool. 
+
+Head back to the [book 2 table of contents](../README.md) to see what's next.

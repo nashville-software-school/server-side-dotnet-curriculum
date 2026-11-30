@@ -83,3 +83,5 @@ The program should be updated to...
 1. After prompting the user for the number of trial runs:
     - Display a message listing the names of the team members who have chickened out.
     - Use the remaining team's adjusted skill level for the heist calculations.
+
+Head back to the [book 1 table of contents](../README.md) to see what's next.

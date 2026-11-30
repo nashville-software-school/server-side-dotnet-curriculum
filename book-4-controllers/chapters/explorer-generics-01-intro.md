@@ -150,3 +150,5 @@ public class TaffyFactory : IFactory<Confectioner>
 > **Note:** Advanced challenges should only be attempted once you complete the practice exercise and feel comfortable with the concept.
 
 Can you create a **`Station`** class from which both **`BatteryStation`** and **`GasStation`** inherit the `Refuel()` method?
+
+Head back to the [book 4 table of contents](../README.md) to see what's next.

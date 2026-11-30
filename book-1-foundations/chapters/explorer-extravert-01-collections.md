@@ -119,3 +119,5 @@ However, Arrays are very good for storing data that won't change much. Let's loo
 1. When the user is creating a plant, they should be presented with a numbered list of the plant types to choose. Iterate through the plant types to print out that list.
 1. When the user chooses a number, use that number to access the plant type string that corresponds to it, and set the `Plant` object's `PlantType` property to that string. 
 1. Update the app to display plant type along with the other properties. 
+
+Head back to the [book 1 table of contents](../README.md) to see what's next.

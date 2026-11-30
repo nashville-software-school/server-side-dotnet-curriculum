@@ -141,7 +141,6 @@ Test the endpoint to make sure that you get the employee along with their servic
 
 The second `if` in the `while` loop is checking to see whether that row includes `ServiceTicket` data. We could choose any required column to check, but the service ticket `Id` column is as good as any to see if the row contains ticket data. If we find that there is data, we add a service ticket to the employee's `ServiceTickets` List.
 
-## Summary
 As you can see, this is quite a lot of code inside the handler. But it's important to note all the things that this code is doing:
 - Managing a connection to the database (over the network)
 - Sending a SQL query to get data
@@ -150,10 +149,10 @@ As you can see, this is quite a lot of code inside the handler. But it's importa
 
 If you are having a hard time understanding _why_ the `while` and `if` statements are necessary, take another look at the results of this query in the pgAdmin query window from step 1. The reader object will go through that same table of results row-by-row, one row per iteration of the `while` loop. Think about what needs to be done with each row, and try to map that to the code in the handler above. 
 
-Up Next: [Creating and Updating an Employee](./honeyrae-04-create.md)
-
 ## 🔍 Additional Materials
 
 1. [`using` statement](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/using)
 1. [database connection](https://en.wikipedia.org/wiki/Database_connection)
 1. [Npgsql documentation](https://www.npgsql.org/index.html)
+
+Up Next: [Creating and Updating an Employee](./honeyrae-04-create.md)

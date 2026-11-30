@@ -215,4 +215,4 @@ For more inheritance practice, follow the instructions in this repo:
 
 https://github.com/nashville-software-school/ShootingDice
 
-Up Next: [Loncotes County Library](./loncotes-01-setup.md)
+Head back to the [book 3 table of contents](../README.md) to see what's next.

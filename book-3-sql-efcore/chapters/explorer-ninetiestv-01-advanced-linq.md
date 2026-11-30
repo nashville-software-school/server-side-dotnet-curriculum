@@ -60,3 +60,5 @@ https://www.youtube.com/watch?v=p5myHVOtmiU
 
 ### 101 LINQ Samples
 https://docs.microsoft.com/en-us/samples/dotnet/try-samples/101-linq-samples/
+
+Head back to the [book 3 table of contents](../README.md) to see what's next.

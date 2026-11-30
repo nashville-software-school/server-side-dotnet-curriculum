@@ -376,3 +376,5 @@ foreach(??? gv in gasVehicles)
     Console.WriteLine($"{gv.CurrentTankPercentage}");
 }
 ```
+
+Head back to the [book 4 table of contents](../README.md) to see what's next.

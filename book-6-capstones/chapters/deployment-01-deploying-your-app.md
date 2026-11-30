@@ -1,4 +1,6 @@
-# ⛅️ Deploying Your Application
+# ⛅️ Deployment
+
+## Deploying Your Application
 
 Your capstone works. You can log in, click through every view and show it off, as long as it's running on your laptop. So what happens when you want to send someone a link? Right now there's nothing for that link to point to, because the only computer running your app is the one in front of you, and it stops serving the moment you close the lid. Getting your app onto a computer that never sleeps, with an address anyone can type into a browser, is what we call `deployment`.
 
@@ -71,3 +73,5 @@ If you want to explore platforms beyond the free options above, see [Hosting Pla
 1. Refresh the page and navigate to a few different views. If you stay logged in, the cookie is working.
 
 Expect to get stuck at least once. Deployment errors tend to be vague, and the answer usually lives in your platform's logs, so find where your platform shows them before you need them. Every developer who has shipped an app has stared at a blank page wondering where it all went wrong, and every one of them got through it by reading the logs and the docs. You can too!
+
+This is the end of Deployment. Head back to the [book 6 table of contents](../README.md) to see what's next.

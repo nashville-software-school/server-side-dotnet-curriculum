@@ -48,8 +48,8 @@ This class has a number of _attributes_ on it and on the methods that you haven'
 1. Finally, the `Get` method is an endpoint. The `Ok` method that gets called inside `Get` will create an HTTP response with a status of `200`, as well as the data that's passed in. It is decorated with the `HttpGet` attribute to mark it as a `GET` endpoint, but is technically unnecessary as `GET` is the default. `Authorize` will be covered in the next exercise. 
 1. You've already seen `BikeDTO` and the rest of this project's DTOs back in book 2 and book 3, they work exactly the same way here. `Select` projects each `Bike` entity into its `BikeDTO`, giving you full control over the exact shape of the JSON response.
 
-Up Next: [Bianca's Tour II: Auth](./biancas-03-auth.md)
-
 ## 🔍 Additional Materials
 1. [ControllerBase class](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.mvc.controllerbase?view=aspnetcore-8.0)
 1. [ApiController Attribute](https://learn.microsoft.com/en-us/aspnet/core/web-api/?view=aspnetcore-8.0#apicontroller-attribute-1)
+
+Up Next: [Bianca's Tour II: Auth](./biancas-03-auth.md)

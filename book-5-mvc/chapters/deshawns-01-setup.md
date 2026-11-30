@@ -123,9 +123,9 @@ That second one is why the navigation properties (`City`, `Owner`, `Dog`, `Walke
 
 In the next exercise you'll use these models to create and seed the database.
 
-Up Next: [Database](./deshawns-02-database.md)
-
 ## 🔍 Additional Materials
 1. [Overview of ASP.NET Core MVC](https://learn.microsoft.com/en-us/aspnet/core/mvc/overview)
 1. [Nullable reference types](https://learn.microsoft.com/en-us/dotnet/csharp/nullable-references)
 1. [Working with nullable reference types in EF Core](https://learn.microsoft.com/en-us/ef/core/miscellaneous/nullable-reference-types)
+
+Up Next: [Database](./deshawns-02-database.md)

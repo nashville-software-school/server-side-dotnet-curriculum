@@ -70,3 +70,5 @@ public class ValidationException : Exception
 }
 ```
 In the method for posting a plant, try to think of ways in which the user could provide bad input (in addition to the input we handled in the [bug report exercise](./extravert-08-exceptions.md)). Some of these won't actually throw Exceptions unless you explicitly throw them (for example, the ZIP should not have more than 5 numbers). Throw the `ValidationException` with a message about what's wrong for any of these other validation issues. See if you can figure out where to `catch` them in the application. As always, ask a colleague or an instructor if you get stuck. 
+
+Head back to the [book 1 table of contents](../README.md) to see what's next.

@@ -156,8 +156,8 @@ This time the controller passes a single `Walker` instead of a list, so the view
 
 Run the application and go to `/Walkers/Details/1`, or click on one of the Details links in the walkers list. Then go to `/Walkers/Details/999` to see that you get a 404 response back.
 
-Up Next: [Owners](./deshawns-05-owners.md)
-
 ## 🔍 Additional Materials
 1. [Razor syntax reference](https://learn.microsoft.com/en-us/aspnet/core/mvc/views/razor)
 1. [Anchor Tag Helper](https://learn.microsoft.com/en-us/aspnet/core/mvc/views/tag-helpers/built-in/anchor-tag-helper)
+
+Up Next: [Owners](./deshawns-05-owners.md)

@@ -158,3 +158,5 @@ if (response.IsSuccessStatusCode)
 Unsurprisingly, the `GetAsync` method performs an asynchronous operation (same as when we made `fetch` calls in Javascript). While in Javascript we dealt with Promises, .NET uses something similar called Tasks. It might be helpful to think of a Task as data that's not immediately available, but will be at some point in the future. By using the `await` keyword, we can tell the program to wait for a task to be completed before capturing the returned data and continuing.
 
 The `async` keyword is only needed in the method's signature. It doesn't do anything on its own. All it does is make the `await` keyword available in the method.
+
+Head back to the [book 4 table of contents](../README.md) to see what's next.

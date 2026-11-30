@@ -134,4 +134,4 @@ This endpoint now functions as the create, update, and delete for a ticket's emp
 ## ✍️ Reflections
 1. What would happen if you sent an empty `employees` array in a `PUT` request? Try it. Is that the behavior you'd want?
 
-Up Next: [Car Builder](./carbuilder-01-setup.md)
+This is the end of Honey Rae's Repairs. If you would like to explore using this API to serve data to a front-end client, look in the explorer exercises. There is also an exercise there to add additional endpoints to this API that require more complex logic. In addition to practicing with endpoints, they are good algorithmic practice. Head back to the [book 2 table of contents](../README.md) to see what's next.

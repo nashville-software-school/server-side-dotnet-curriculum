@@ -257,9 +257,9 @@ Finally, give users a way to get to the edit and delete pages. In your `Views/Ow
 ```
 (If you named your loop variable something other than `owner`, use that name instead.)
 
-Up Next: [View Models](./deshawns-07-view-models.md)
-
 ## 🔍 Additional Materials
 1. [Tag Helpers in forms](https://learn.microsoft.com/en-us/aspnet/core/mvc/views/working-with-forms)
 1. [Model binding](https://learn.microsoft.com/en-us/aspnet/core/mvc/models/model-binding)
 1. [Prevent Cross-Site Request Forgery (XSRF/CSRF) attacks](https://learn.microsoft.com/en-us/aspnet/core/security/anti-request-forgery)
+
+Up Next: [View Models](./deshawns-07-view-models.md)

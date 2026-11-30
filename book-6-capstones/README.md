@@ -1,4 +1,6 @@
 # 🚀 Book 6 - Capstone Project
+This book covers your capstone project, which serves as the final assessment for the course.
+
 
 | Question | Where to look |
 |---|---|

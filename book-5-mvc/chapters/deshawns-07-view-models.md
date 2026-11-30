@@ -282,7 +282,7 @@ Update the `/Owners/Edit/{id}` page to use the `OwnerFormViewModel`, so that the
 1. The hidden `Id` input in `Edit.cshtml` now needs to be `<input asp-for="Owner.Id" type="hidden" />`. This is the situation the hidden input was for: the route's `id` can't fill in `Owner.Id`, so without this input, the owner that gets bound has an `Id` of `0`, and `Update` will _add_ a new owner instead of updating the existing one.
 1. Update the `catch` block in the `POST` `Edit` action, the same way you did for `Create`.
 
-Up Next: [Validation](./deshawns-08-validation.md)
-
 ## 🔍 Additional Materials
 1. [Views in ASP.NET Core MVC: passing data to views](https://learn.microsoft.com/en-us/aspnet/core/mvc/views/overview#pass-data-to-views)
+
+Up Next: [Validation](./deshawns-08-validation.md)

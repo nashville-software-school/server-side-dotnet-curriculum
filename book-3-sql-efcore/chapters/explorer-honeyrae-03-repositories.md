@@ -93,3 +93,5 @@ We can use a rudimentary version of the repository pattern to keep the logic for
 
 ## Creating more repositories
 See if you can create the `CustomerRepository` and `ServiceTicketRepository` on your own. Remember to register them with `AddTransient` in `Program.cs`. When you are done you will have much cleaner and easier to read endpoints, and repository methods that are reusable. 
+
+Head back to the [book 3 table of contents](../README.md) to see what's next.

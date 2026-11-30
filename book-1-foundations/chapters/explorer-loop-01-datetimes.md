@@ -96,3 +96,5 @@ Implement the following features:
 1. Allow the user to see the average time that currently stocked products have been on the shelf (in days).
 1. Allow the user to see the average amount of time the sold products were on the shelf before sale. 
 1. CHALLENGE: Use the `Hours` property of the `DateTime` class to discover the busiest sales hours at the store. Display each hour in the day with their sales numbers. You will need to minimally add hours, minutes, and seconds data for each of the sold products.     
+
+Head back to the [book 1 table of contents](../README.md) to see what's next.

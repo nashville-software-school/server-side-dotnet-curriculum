@@ -10,4 +10,4 @@ In DeShawn's Dog Walking, a city can have many walkers in it, and a walker can w
    - This one endpoint has to account for cities being added, cities being removed, and cities that are unaffected, since the client is only sending you the final list, not a diff.
 1. Test each endpoint as you complete it.
 
-Up Next: [Coding Self-Assessment](./assessment-02.md)
+This is the end of DeShawn's Dog Walking. Head back to the [book 2 table of contents](../README.md) to see what's next.

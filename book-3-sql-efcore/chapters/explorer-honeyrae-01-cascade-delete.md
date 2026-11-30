@@ -86,5 +86,6 @@ SELECT * FROM Employee WHERE IsActive = true;
 ```
 You have to remember to do this anytime your app only wants to show or use "non-deleted" employees. One upside worth noting for this specific relationship: because soft-deleting never touches `ServiceTicketEmployee`, it's the only option here that automatically preserves a full history of who was ever assigned to a ticket, even employees who no longer work there.
 
-## Summary
 As you can see, there is no "best practice" when it comes to handling deletes with related data. You have to decide what the behavior is that you want you app to exhibit, and use the right method for your use case. Try each of them, and decide which one is the best for this use case. 
+
+Head back to the [book 3 table of contents](../README.md) to see what's next.

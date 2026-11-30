@@ -144,7 +144,8 @@ Restart the API, and refresh the browser. You should now see Car Builder loading
 Test the app to make sure all of the `select` elements are getting populated with the right data. 
 
 
-Up Next: [Submitting an Order](./carbuilder-04-submit-order.md)
-## 🔍  Extra Materials
+## 🔍 Additional Materials
 1. [await](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/await)
 1. [async function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
+
+Up Next: [Submitting an Order](./carbuilder-04-submit-order.md)

@@ -1,4 +1,4 @@
-# 🚙🚗 Car Builder Setup
+# 🚙🚗 Car Builder
 The main goal of this project is to help you think about how the APIs you are going to build from this point in the course forward fit into a larger full-stack application architecture. This column assumes you have completed the front-end Car Builder project.
 
 ## Choose Your Path

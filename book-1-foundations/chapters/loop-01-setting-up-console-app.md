@@ -1,4 +1,6 @@
-# Intro to working with C# in VS Code 
+# :football: :curly_loop: Thrown for a Loop
+
+## Intro to working with C# in VS Code
 
 ### Using the .NET CLI to create and run programs
 It's time to make your first program! When you installed the .NET SDK (Software Development Kit) it came with the .NET CLI (command line interface). It includes many commands that are helpful for creating, building, and running .NET programs. Anytime you want to run a command using the .NET CLI in your terminal, it will always start with `dotnet`, followed by one or more subcommands. The first one we're going to use is `dotnet new`.<br>

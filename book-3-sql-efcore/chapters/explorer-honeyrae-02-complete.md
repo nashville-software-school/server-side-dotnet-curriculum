@@ -53,3 +53,4 @@ The endpoint to update a service ticket's assigned employees is its own case, it
 ## Cleaning up Program.cs
 Once every endpoint above is rewritten, every `Employee`, `Customer`, and `ServiceTicket` endpoint in your API reads from and writes to the database, none of them fall back to the `customers`, `employees`, `serviceTickets`, or `serviceTicketEmployees` collections you seeded at the top of `Program.cs` all the way back in Book 2. Those collections aren't doing anything anymore. Go ahead and comment them out or delete them entirely, whichever you prefer, your API will behave exactly the same either way.
 
+Head back to the [book 3 table of contents](../README.md) to see what's next.

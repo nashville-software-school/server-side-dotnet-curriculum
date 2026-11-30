@@ -1,4 +1,6 @@
-# Creating a new Web API project
+# 🍯 💻 Honey Rae's Repairs
+
+## Creating a new Web API project
 In this exercise we will go over the steps for creating a new ASP.NET Core Web API using the Minimal APIs feature. You can use this setup guide for all of the projects in this book. 
 
 Web APIs respond to HTTP requests with HTTP responses. Here are two short videos as a refresher on how HTTP requests and responses are structured:

@@ -230,9 +230,9 @@ Write down a few sentences describing what each of the following is, and what it
 - Razor
 - layout
 
-Up Next: [Walkers](./deshawns-04-walkers.md)
-
 ## 🔍 Additional Materials
 1. [Routing to controller actions in ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/mvc/controllers/routing)
 1. [Views in ASP.NET Core MVC](https://learn.microsoft.com/en-us/aspnet/core/mvc/views/overview)
 1. [Layout in ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/mvc/views/layout)
+
+Up Next: [Walkers](./deshawns-04-walkers.md)

@@ -154,8 +154,8 @@ Apply everything from this exercise to the edit form for owners:
 1. Add an error with `ModelState.AddModelError` in the `catch` block.
 1. Add the validation summary and the validation message `<span>`s to `Edit.cshtml`.
 
-Up Next: [Dogs](./deshawns-09-dogs.md)
-
 ## 🔍 Additional Materials
 1. [Model validation in ASP.NET Core MVC](https://learn.microsoft.com/en-us/aspnet/core/mvc/models/validation)
 1. [Partial views in ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/mvc/views/partial)
+
+Up Next: [Dogs](./deshawns-09-dogs.md)

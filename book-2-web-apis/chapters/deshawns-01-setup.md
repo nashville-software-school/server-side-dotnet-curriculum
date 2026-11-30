@@ -57,9 +57,9 @@ in the `serverReadyAction` section automaticaly opens Swagger (a tool for docume
 
 That's it for the tour of the application! It's time to start coding... oh wait. No! It's time to start planning!
 
-Up Next: [User Stories](./deshawns-02-user-stories.md)
-
 
 
 ## 🔍 Additional Materials
 1. [Proxy API Requests locally](https://vitejs.dev/config/server-options.html#server-proxy)
+
+Up Next: [User Stories](./deshawns-02-user-stories.md)

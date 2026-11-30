@@ -1,4 +1,4 @@
-# ExtraVert :potted_plant:
+# :potted_plant: ExtraVert
 In this project we will build a console app that allows users to browse, list, and buy secondhand plants. As every book in this curriculum progresses, you will notice that there are fewer and fewer explanations and code examples to show you how to do something. In this column of the book, you will get detailed instructions on what code to write, but few code snippets.
 
 You can always refer back to a previous column if you need help with syntax, but try to look up the documentation for the C# language feature you are trying to use as well. Getting used to reading documentation is a big part of being a software developer. The only real way to get better at it is by doing a lot of it. 

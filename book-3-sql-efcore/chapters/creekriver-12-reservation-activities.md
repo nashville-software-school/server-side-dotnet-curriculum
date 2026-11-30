@@ -188,7 +188,4 @@ Test this endpoint with a body like:
 1. Restart the debugger and `GET /api/reservations`. Confirm each reservation now has a `reservationActivities` array, with the nested `activity` data and a `quantity` for each.
 1. `POST` a new activity onto one of your reservations, then `GET /api/reservations` again to confirm it shows up.
 
-## Summary
-This is the end of the walk-through for Entity Framework Core. Before moving to the second column, do the "Up Next" Exercise on Inheritance. After finishing the other columns, check out the explorer exercises for this project.
-
-Up Next: [Inheritance](./explorer-creekriver-03-inheritance.md), then [Loncotes County Library](./loncotes-01-setup.md) once you've finished it.
+This is the end of Creek River Campground. Before moving to the second column, do the [Inheritance](./explorer-creekriver-03-inheritance.md) explorer exercise. After finishing the other columns, check out the explorer exercises for this project. Head back to the [book 3 table of contents](../README.md) to see what's next.

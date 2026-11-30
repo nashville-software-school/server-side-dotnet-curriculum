@@ -164,8 +164,6 @@ Test the functionality of the app. Click on the details buttons for a few bikes.
 
 ![Bianca's details view](../../assets/biancas-details-view.png) 
 
-Up Next: [Bikes in Garage](./biancas-06-bikes-in-garage.md)
-
 ## ✍️ Reflections
 Think about the process we went through to add each of these features:
 1. Create (or examine an existing) UI component. 
@@ -175,3 +173,5 @@ Think about the process we went through to add each of these features:
 1. Use the data access module to get the data into the component that needs it. 
 
 You can use this process to build every feature that you add to your own applications. 
+
+Up Next: [Bikes in Garage](./biancas-06-bikes-in-garage.md)

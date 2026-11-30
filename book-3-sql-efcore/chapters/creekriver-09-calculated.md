@@ -60,8 +60,8 @@ This property multiplies the fee per night for this campsite by the total nights
 
 Fortunately, the endpoint to get reservations already includes `Campsite` and `CampsiteType`, so test it again to see the `totalCost` values appear in the JSON response for each reservation. 
 
-Up Next: [Planning Two New Features: Amenities and Activities](./creekriver-10-planning-activities.md)
-
 ## 🔍 Additional Materials
 1. [Access Modifiers](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/access-modifiers)
 1. [Fields](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/fields)
+
+Up Next: [Planning Two New Features: Amenities and Activities](./creekriver-10-planning-activities.md)

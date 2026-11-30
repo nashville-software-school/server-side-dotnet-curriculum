@@ -21,4 +21,4 @@ You can get the user's assigned chores from the `GET /api/userprofile/{id}` endp
 ```
 
 ___
-This is the end of the HouseRules project.
+This is the end of House Rules. Head back to the [book 4 table of contents](../README.md) to see what's next.

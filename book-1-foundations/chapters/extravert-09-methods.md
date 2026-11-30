@@ -77,4 +77,4 @@ Instructions:
 1. Refactor it so that it returns a string in the same format you are already using in the app. Notice that `plant` has the type of `Plant`, so you can use dot notation to access any of the plant's properties you might need.
 1. Use this method everywhere in your app where you were using this format before. Now your code is DRY-er (Don't Repeat Yourself), because you created a method to remove duplicated logic.
 
-Up Next: [Reductio & Absurdum](./reducto-01-requirements.md)
+This is the end of ExtraVert. Head back to the [book 1 table of contents](../README.md) to see what's next.

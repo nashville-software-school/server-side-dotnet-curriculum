@@ -59,4 +59,4 @@ The point of this exercise is the query param on the API, not front end work, so
     ```
 1. Test it in the browser: changing the dropdown should update which orders are shown.
 
-Up Next: [DeShawn's Dog Walking](./deshawns-01-setup.md)
+This is the end of Car Builder. Head back to the [book 2 table of contents](../README.md) to see what's next.

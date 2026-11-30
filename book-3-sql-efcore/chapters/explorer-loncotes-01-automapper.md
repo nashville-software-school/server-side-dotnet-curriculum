@@ -131,3 +131,5 @@ Try using AutoMapper for the rest of the GET endpoints in Loncotes County Librar
 ## 🔍 Additional Materials
 1. [AutoMapper docs](https://docs.automapper.org/en/)
 1. [Queryable Extensions](https://docs.automapper.org/en/stable/Queryable-Extensions.html)
+
+Head back to the [book 3 table of contents](../README.md) to see what's next.

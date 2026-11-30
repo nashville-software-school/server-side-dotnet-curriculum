@@ -108,3 +108,5 @@ Then:
 Once you have finished planning, and set up the code base, it's time to start implementing features! Order the tickets on your project board so that they are in the order you want to complete them. Move the top ticket into the "In Progress" column, and checkout a new branch from main. Use pull requests to merge features into the main branch, and make sure that the ticket moves to the "Done" column. Then start the process again with a new ticket until you have completed the project.
 
 > Note: You should not build the entire API, and then build the entire client. Add endpoints to the API as you need them for the feature you are currently working on. See [Vertical Slices vs. Horizontal Layers](../../book-3-sql-efcore/chapters/resource-04-vertical-vs-horizontal-development.md) for why, and [Request Lifecycle](../../book-3-sql-efcore/chapters/resource-03-request-lifecycle.md) for a map of everything one of those slices actually touches.
+
+This is the end of Shepherd's Pies. Head back to the [book 4 table of contents](../README.md) to see what's next.

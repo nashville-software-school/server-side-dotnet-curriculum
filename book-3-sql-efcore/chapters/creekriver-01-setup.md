@@ -1,4 +1,4 @@
-# Creek River Campground
+# :tent: Creek River Campground
 In this project we will build an API for the reservations website of Creek River Campground. Instead directly writing SQL queries, we will use Entity Framework Core to create and interact with the PostgreSQL database. EF Core will analyze the data models of the application, and create a PostgreSQL database for us that matches our data model!
 
 ## Creating the Project
@@ -117,10 +117,10 @@ Creating the data models for this application will be almost identical to the pr
 
 In the next exercise we will use these models to configure and provide access to the database. 
 
-Up Next: [DbContext](./creekriver-02-db-context.md)
-
 ## 🔍 Additional Materials
 
 [C# Attributes](https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/reflection-and-attributes/)
 
 [C# Reference Types](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/reference-types)
+
+Up Next: [DbContext](./creekriver-02-db-context.md)

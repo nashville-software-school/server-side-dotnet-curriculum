@@ -27,3 +27,5 @@ Make an ERD for this database before you start!
 1. Which emotion is associated with the least number of poems?
 1. Which grade has the largest number of poems with an emotion of joy?
 1. Which gender has the least number of poems with an emotion of fear?
+
+This is the end of Music History & Poems By Kids. Head back to the [book 3 table of contents](../README.md) to see what's next.

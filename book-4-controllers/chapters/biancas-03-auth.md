@@ -156,8 +156,8 @@ The following files and modules contain the code related to auth:
 
 You are _not responsible_ for the auth-related code in those modules, but you are expected to be able to _use_ them properly. In this book you will see multiple examples of how to do so, but you do not need to know _how the code works_, as it is outside the scope of the course.
 
-Up Next: [Bianca's Tour Part III: Dependency Injection](./biancas-04-dependency-injection.md)
-
 ## 🔍 Additional Materials
 
 1. [Cookies](https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies)
+
+Up Next: [Bianca's Tour Part III: Dependency Injection](./biancas-04-dependency-injection.md)

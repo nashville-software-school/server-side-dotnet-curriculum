@@ -68,4 +68,4 @@ Let's implement the second option above by creating another DTO to represent the
 ## Try it for yourself!
 Add another calculated property to the `Patron` class called `Balance` that totals up the unpaid fines that a patron owes. Add a `Paid` property of type `bool` to the `Checkout` class that indicates whether a fee has been paid or not. Try to use the method in this and the previous exercises to break the problem down. Start with a description of the problem, and then pseudo-code. Slowly turn parts of the pseudo-code into actual code as you figure out how to solve each piece. 
 
-Up Next: [Hillary's Hair Care](./hillarys-01-project-requirements.md)
+This is the end of Loncotes County Library. Head back to the [book 3 table of contents](../README.md) to see what's next.

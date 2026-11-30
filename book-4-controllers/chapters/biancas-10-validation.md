@@ -127,7 +127,7 @@ public int BikeId { get; set; }
     ```
 1. Update the `Register` component to display validation errors the same way `CreateWorkOrder` does now. Check for an `errors` property on what `register` returns _before_ treating it as a logged-in user.
 
-Up Next: [Assigning and Completing Work Orders](./biancas-11-update-work-orders.md)
-
 ## 🔍 Additional Materials
 1. [Available Data Annotations](https://learn.microsoft.com/en-us/dotnet/api/system.componentmodel.dataannotations?view=net-10.0)
+
+Up Next: [Assigning and Completing Work Orders](./biancas-11-update-work-orders.md)

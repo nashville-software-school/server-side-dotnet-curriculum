@@ -32,3 +32,4 @@ This code gets the campsite for the reservation from the database with the camps
 1. A reservation cannot be made for a same-day checkin or (more obviously) a check-in in the past. Prevent this with logic in the handler
 1. Open-ended reservations are not allowed. Make sure that the reservation has both a CheckinDate and a CheckoutDate
 
+Head back to the [book 3 table of contents](../README.md) to see what's next.

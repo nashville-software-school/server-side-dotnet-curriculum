@@ -28,8 +28,8 @@ You can call the `Next` method as many times as you need on the the object store
 
 Update your app and then test this feature to see that you get a different, available plant each time you run the app.
 
-Up Next: [Searching for Sunlight](./extravert-05-search.md)
-
 ## 🔍 Additional Materials
 
 [.NET Random class](https://learn.microsoft.com/en-us/dotnet/api/system.random?view=net-8.0)
+
+Up Next: [Searching for Sunlight](./extravert-05-search.md)

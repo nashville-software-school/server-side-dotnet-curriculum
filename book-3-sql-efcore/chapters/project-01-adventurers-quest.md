@@ -253,3 +253,5 @@ Let's make the challenges a little more interesting. Add 2 to 5 more challenges 
 
 ## Phase 8
 Add code to record the number of successful challenges the adventurer completes during a quest. If the user chooses to repeat the quest, multiply this number by 10 and add it to the initial `Awesomeness` of the adventurer on their next quest.
+
+Head back to the [book 3 table of contents](../README.md) to see what's next.

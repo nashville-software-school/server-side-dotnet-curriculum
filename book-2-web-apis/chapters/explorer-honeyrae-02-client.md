@@ -24,3 +24,4 @@ Add a button next to the delete button to mark a request as complete, and correc
 1. On submit, build the list of employees the user checked, and send the whole ticket, including that list, in a `PUT` request to update it. Remember the API expects the entire ticket object, not just the employees, so you'll need the rest of the ticket's data too. After submission, the app should navigate back to the details for that ticket.
 1. The assign button should appear in the "Employees" row instead of "Unassigned" when there's already at least one employee assigned, otherwise display the assigned employees' names.
 
+Head back to the [book 2 table of contents](../README.md) to see what's next.

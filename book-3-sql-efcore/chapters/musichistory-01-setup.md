@@ -1,4 +1,6 @@
-# Creating a Database with pgAdmin
+# 🎵📚 Music History & Poems By Kids
+
+## Creating a Database with pgAdmin
 
 There are a number of ways you will learn to create new databases in this course. In this exercise we will go over creating a database using the pgAdmin UI. This process is useful for exercises like the next exercise, and you will find it useful if you want to practice PostgreSQL on its own, without a web application. 
 
