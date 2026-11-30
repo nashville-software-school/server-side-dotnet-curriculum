@@ -12,6 +12,8 @@ Learning Objectives:
 Our interaction with the type system is about to get more complicated, so let's review what we've seen so far about declaring variables with different types. 
 
 This is what it looks like to declare `string`, `int` and `bool` type variables:
+<br>
+
 ![type declarations](../../assets/type-declarations-example.png)
 
 We can reassign the values of these variables, but only values that are the same type that the variable was declared to hold. So...
@@ -37,6 +39,8 @@ This is an example of creating a new List:
 List<string> names = new List<string>();
 ``` 
 Suddenly, we've departed significantly from JS in syntax, but if we break down this statement it is the same as the other types above, with the same pieces:
+<br>
+
 ![list initialization](../../assets/list-initialization.png)
 
 You've probably noticed that there are two types in the type definition for the `names` variable, `List`, and `string`. The type inside the `<>` angle braces indicates what type all of the items in the List will be. This names list will only have strings in it. 

@@ -48,7 +48,10 @@ new Product()
 ```
 
 Uh oh. What happens when we do that? You should see a compiler error (hover over a number with a red squiggle under it) looking something like this:
+<br>
+
 ![Decimal Compiler Error](../../assets/decimal-compiler-error.png)
+
 The reason this happens is that the C# compiler reads that `15.00` as a `double` value, and doesn't allow you to convert from one to the other (the reason for that is something you don't need to know right now). The message tells us to add an `M` at the end of the value to indicate to the compiler that our number is a `decimal`, and not a `double`, so let's do that:
 ``` csharp
 new Product()

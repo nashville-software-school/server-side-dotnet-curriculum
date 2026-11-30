@@ -3,6 +3,8 @@ In this chapter we will create the Models classes for House Rules, add code to `
 
 ## ERD for House Rules
 You haven't been given user stories or wireframes for this project, but here is the ERD representing the data model for the system: 
+<br>
+
 ![House Rules ERD](../../assets/house-rules-erd.png)
 
 > **NOTE:** The ERD shows `UserName` and `Email` on `UserProfile`, but in this project they live on the `IdentityUser`, the same as in Bianca's Bikes. Use the `UserProfile` class you copied from Bianca's Bikes. Don't add `UserName` or `Email` columns to it, because the `Register` endpoint never sets them, and every registration would fail.
