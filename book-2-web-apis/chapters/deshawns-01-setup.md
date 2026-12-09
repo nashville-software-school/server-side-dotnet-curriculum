@@ -4,7 +4,6 @@ In this project you will have the opportunity to build a full stack application 
 ## Setup
 
 1. Use [this](https://github.com/nss-group-projects/dotnet-deshawns-react) template to create your own repo, and clone it locally
-    > :bulb: If your cohort is using .NET 10, check the **Include all branches** checkbox before clicking "Create repository." After cloning, run `git checkout net10` to switch onto the .NET 10 version of the project before continuing — see that branch's README for what's different.
 1. The React app is in a folder called `client`. Navigate to that directory and run `npm install`
 1. Start the API with the VS Code debugger. 
     > :bulb: Did Swagger just open on its own in a browser tab? That's the `.vscode` folder in this project doing exactly what it's configured to do — more on that further down in this exercise.
