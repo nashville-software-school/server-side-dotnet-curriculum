@@ -236,20 +236,20 @@ List<IFlying> birds = new List<IFlying>() { p, s };
 - [Interface-based programming](https://en.wikipedia.org/wiki/Interface-based_programming)
 - [Interfaces - define behavior for multiple types](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/interfaces)
 
-## Practice: More Gary's Wholesale Garage
+## Practice: More of Creek River's Fleet
 
-> this exercise will build on the C# project you build in the previous book.
+> This practice builds on the `CreekRiverFleet` project you created in the [Class-Based Inheritance](../../book-3-sql-efcore/chapters/explorer-creekriver-03-inheritance.md) explorer exercise in book 3.
 
-Here are some types of vehicles from **Gary's Wholesale Garage**.
+Here are some types of vehicles Creek River Campground could keep in its fleet.
 
-1. Scooter
-1. Car
-1. Jetski
-1. RV
-1. Motorcycle
-1. Boat
-1. Truck
-1. Light aircraft
+1. Golf cart
+1. Utility cart
+1. Maintenance truck
+1. Tractor
+1. Riding mower
+1. ATV
+1. Pontoon boat
+1. Shuttle van
 
 Now, all of these types of things have some attributes and behaviors in common.
 
@@ -265,14 +265,13 @@ There are other attributes and behaviors that **some** specific kinds of these v
 - Some use a propeller to move
 - Some have wheels
 - Some have doors
-- Some use a jet to move
 
 ## Gas Fueling Problem
 
 In your project you should have classes that resemble the code below.
 
 ```cs
-public class Zero : Vehicle // Electric motorcycle
+public class GolfCart : Vehicle // Electric cart the rangers use to patrol the grounds
 {
     public double BatteryKWh { get; set; }
 
@@ -284,7 +283,19 @@ public class Zero : Vehicle // Electric motorcycle
 ```
 
 ```cs
-public class Cessna : Vehicle // Propellor light aircraft
+public class UtilityCart : Vehicle // Electric cart the grounds crew uses to haul firewood and supplies
+{
+    public double BatteryKWh { get; set; }
+
+    public void ChargeBattery()
+    {
+        // method definition omitted
+    }
+}
+```
+
+```cs
+public class MaintenanceTruck : Vehicle // Gas powered truck for hauling and repairs
 {
     public double FuelCapacity { get; set; }
 
@@ -296,19 +307,7 @@ public class Cessna : Vehicle // Propellor light aircraft
 ```
 
 ```cs
-public class Tesla : Vehicle // Electric car
-{
-    public double BatteryKWh { get; set; }
-
-    public void ChargeBattery()
-    {
-        // method definition omitted
-    }
-}
-```
-
-```cs
-public class Ram : Vehicle // Gas powered truck
+public class Tractor : Vehicle // Gas powered tractor for mowing and grounds work
 {
     public double FuelCapacity { get; set; }
 
@@ -324,13 +323,13 @@ Your challenge is to replace your `Program.cs` with the following code and make 
 > **HINT:** An example addition to your code might be an `IElectricVehicle` interface.
 
 ```cs
-using Garage;
-Zero fxs = new Zero();
-Zero fx = new Zero();
-Tesla modelS = new Tesla();
+using CreekRiverFleet;
+GolfCart rangerCart = new GolfCart();
+GolfCart patrolCart = new GolfCart();
+UtilityCart haulingCart = new UtilityCart();
 
 List<???> electricVehicles = new List<???>() {
-    fx, fxs, modelS
+    rangerCart, patrolCart, haulingCart
 };
 
 Console.WriteLine("Electric Vehicles");
@@ -352,11 +351,11 @@ foreach(??? ev in electricVehicles)
 
 /***********************************************/
 
-Ram ram = new Ram ();
-Cessna cessna150 = new Cessna ();
+MaintenanceTruck truck = new MaintenanceTruck();
+Tractor tractor = new Tractor();
 
 List<???> gasVehicles = new List<???>() {
-    ram, cessna150
+    truck, tractor
 };
 
 Console.WriteLine("Gas Vehicles");
