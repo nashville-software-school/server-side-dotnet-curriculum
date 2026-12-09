@@ -86,7 +86,7 @@ Because that second job changes the database schema, you need a new migration. S
 dotnet ef migrations add RequireWorkOrderDescription
 dotnet ef database update
 ```
-If you open the new migration file, you'll see an `UpdateData` call for the seeded admin user's `PasswordHash` alongside the `Description` change. That's expected: the hash is generated from your `AdminPassword` secret with a random salt every time the project builds, so it will show up in every migration you create. It's harmless.
+If you open the new migration file, you'll see `UpdateData` calls for each seeded user's `PasswordHash` alongside the `Description` change. That's expected: the hashes are generated from your `AdminPassword` and `EmployeePassword` secrets with a random salt every time the project builds, so they will show up in every migration you create. It's harmless.
 
 Start the app again and submit the form with an empty description to confirm the new error message shows up.
 

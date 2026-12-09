@@ -81,16 +81,24 @@ There are a few major changes to the DbContext class that you will interact with
     - `IdentityUserRole` - a many-to-many table between roles and users. These define which users have which roles. 
 1. In `OnModelCreating`, we are seeding the database with rows in the above tables. For example:
     ``` csharp
-    modelBuilder.Entity<IdentityUser>().HasData(new IdentityUser
+    modelBuilder.Entity<IdentityUser>().HasData(new IdentityUser[]
+    {
+        new IdentityUser
         {
             Id = "dbc40bc6-0829-4ac5-a3ed-180f5e916a5f",
             UserName = "Administrator",
             Email = "admina@strator.comx",
+            ConcurrencyStamp = "3d9e7c41-8b2a-4f6d-a1e5-7c0b9f2d4e68",
+            SecurityStamp = "e2b4f6a8-1c3d-4e5f-8a9b-0c1d2e3f4a5b",
             PasswordHash = new PasswordHasher<IdentityUser>().HashPassword(null, _configuration["AdminPassword"])
-        });
+        },
+        // ...the other three users
+    });
     ```
-    - The `Id`s for the Identity Framework tables are _Guids_, not `ints`. A `Guid` (Global Unique Identifier) can be generated with `Guid.NewGuid()`. You will need to do this when you create your own data to seed. 
-    - The password is being _hashed_ before storage in the database, and we are retrieving it from the _user-secrets_ so that it is not stored in the GH repository. The details of password hashing are beyond the scope of the course. The only thing you should know is that hashing the password obscures the actual password in the database for security reasons. 
+    - The `Id`s for the Identity Framework tables are _Guids_ stored as strings, not `ints`. A `Guid` (Global Unique Identifier) is a random value that is practically guaranteed to be unique. When you seed your own users, generate a new `Guid` for each one (with an online Guid generator, for example) and paste it in as a string. Don't call `Guid.NewGuid()` inside `HasData`, because the user would get a different `Id` every time the project builds, and every new migration would try to replace your seeded users.
+    - `IdentityUser` gives every new user a random `ConcurrencyStamp` and `SecurityStamp`. In seed data, that would make them change every time the project builds too, so each seeded user gets its own fixed `Guid` for both.
+    - The password is being _hashed_ before storage in the database, and we are retrieving it from the _user-secrets_ so that it is not stored in the GitHub repository. The admins' passwords come from `AdminPassword`, and the other employees' passwords come from `EmployeePassword`. The details of password hashing are beyond the scope of the course. The only thing you should know is that hashing the password obscures the actual password in the database for security reasons. 
+    - Four users are seeded, and each `IdentityUser` has a matching `UserProfile` with its `IdentityUserId`. Admina Strator and Bianca Bellini each have a row in `IdentityUserRole` that gives them the `Admin` role. The mechanics, Dana Chen and Luis Ortega, don't have a row there at all, and that's all it takes for a user to be a regular employee.
 
 ## Examples from the codebase
 > AuthController.cs

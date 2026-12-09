@@ -87,7 +87,7 @@ You will not be able to complete this project efficiently without proper plannin
 
 1. Create an empty GitHub repository for this project:
     - Add all of the user stories as issues to the repo
-    - create a GH project board, and add all of the issues to it.
+    - Create a GitHub project board, and add all of the issues to it.
 
 1. Create an ERD using the entities provided in the technical requirements. Remember that a many-to-many relationship will need a table in addition to the entities listed above. After your first draft of the ERD, make sure that the data model you have created will support the features listed in the user stories.
 
@@ -98,15 +98,15 @@ This project does not include template code. Instead, set it up the same way as 
 - Save the connection string for a database called `ShepherdsPies` to the user secret `ShepherdsPiesDbConnectionString`.
 
 Then:
-1. Use your ERD to create models for your entities in the `Models` folder. Remember to use _composition_ for related data. Since you deleted the `<Nullable>enable</Nullable>` line during setup, every `string` is a nullable type, so use `[Required]` on every `string` that should be `NOT NULL`. That includes `FirstName`, `LastName`, `Address`, and `IdentityUserId` on the `UserProfile` you copied, since Bianca's Bikes' `UserProfile` doesn't have them.
+1. Use your ERD to create models for your entities in the `Models` folder. Remember to use _composition_ for related data. Since you deleted the `<Nullable>enable</Nullable>` line during setup, every `string` is a nullable type, so use `[Required]` on every `string` that should be `NOT NULL`. That includes `FirstName`, `LastName`, `Address`, and `IdentityUserId` on the `UserProfile` you copied, since Bianca's Bikes' `UserProfile` doesn't mark them `[Required]`.
 1. Add a `DbSet` property to `ShepherdsPiesDbContext` for each of your new classes, next to the `UserProfiles` one you kept during setup.
-1. In `OnModelCreating`, seed the database with the menu above (sizes, cheeses, sauces, and toppings), a few more employees, and some orders with pizzas on them. Make sure at least one order is for delivery, and that some orders were placed today.
+1. In `OnModelCreating`, seed the database with the menu above (sizes, cheeses, sauces, and toppings) and some orders with pizzas on them. The `ShepherdsPiesDbContext` you copied already seeds four employees (two admins and two regular employees), so use them as the employees on your orders, or rename them to fit Joe's restaurant. If you want more, copy one of the seeded regular employees and give the new `IdentityUser` its own `Id`, `ConcurrencyStamp`, and `SecurityStamp`. See [BiancasBikesDbContext](./biancas-03-auth.md#biancasbikesdbcontext) in Bianca's Bikes for how that seed works. Make sure at least one order is for delivery, and that some orders were placed today.
 1. Create an initial migration, and then update the database.
 1. Add, commit, and push this code to the remote repository you created during planning.
 
 ## Starting to Code
 Once you have finished planning, and set up the code base, it's time to start implementing features! Order the tickets on your project board so that they are in the order you want to complete them. Move the top ticket into the "In Progress" column, and checkout a new branch from main. Use pull requests to merge features into the main branch, and make sure that the ticket moves to the "Done" column. Then start the process again with a new ticket until you have completed the project.
 
-> Note: You should not build the entire API, and then build the entire client. Add endpoints to the API as you need them for the feature you are currently working on. See [Vertical Slices vs. Horizontal Layers](../../book-3-sql-efcore/chapters/resource-04-vertical-vs-horizontal-development.md) for why, and [Request Lifecycle](../../book-3-sql-efcore/chapters/resource-03-request-lifecycle.md) for a map of everything one of those slices actually touches.
+> **NOTE:** You should not build the entire API, and then build the entire client. Add endpoints to the API as you need them for the feature you are currently working on. See [Vertical Slices vs. Horizontal Layers](../../book-3-sql-efcore/chapters/resource-04-vertical-vs-horizontal-development.md) for why, and [Request Lifecycle](../../book-3-sql-efcore/chapters/resource-03-request-lifecycle.md) for a map of everything one of those slices actually touches.
 
 This is the end of Shepherd's Pies. Head back to the [book 4 table of contents](../README.md) to see what's next.

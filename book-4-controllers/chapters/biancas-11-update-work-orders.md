@@ -86,7 +86,7 @@ useEffect(() => {
     getMechanics().then(setMechanics);
 }, []);
 ```
-Use the console to test that the interface for choosing a mechanic works correctly. Log in as an employee who isn't an admin to confirm that the dropdown still has mechanics in it (you might have to register a new user first). 
+Use the console to test that the interface for choosing a mechanic works correctly. Log in as an employee who isn't an admin to confirm that the dropdown still has mechanics in it. The seeded mechanics, Dana Chen and Luis Ortega, aren't admins, and they log in with your `EmployeePassword`. 
 
 ## Create the Endpoint
 Add this endpoint to the `WorkOrderController`:

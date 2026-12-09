@@ -137,7 +137,7 @@ public IActionResult GetWithRoles()
 - This is a very inefficient way to do this query, but better solutions require a level of complexity that is not necessary right now. The query gets user profiles, then searches for user roles associated with the profile, and maps each of those to role names.
 - Notice this projects into `UserProfileDTO`, not the `UserProfile` entity, same reason as `Me()` and `UserProfileController.Get()` back in the Auth exercise: `Email`, `UserName`, and `Roles` aren't columns on `UserProfile` itself.
 
-The `promote` and `demote` functions currently only log to the console, but the component should be viewable now. Test it to see if admins have a demote button, and non-admins have a promote button (you might have to register a few more users). Use the console to check that the buttons work.
+The `promote` and `demote` functions currently only log to the console, but the component should be viewable now. Test it to see if admins have a demote button, and non-admins have a promote button (Admina Strator and Bianca Bellini are the seeded admins, and the mechanics, Dana Chen and Luis Ortega, aren't admins). Use the console to check that the buttons work.
 
 ## Adding Promote and Demote Endpoints
 
@@ -234,7 +234,7 @@ That means:
 1. A user you promote won't see `Employees` in the navbar or have admin access until they log out and log back in.
 1. A user you demote _keeps_ admin access until they log out, or until their cookie expires.
 
-To test promotion, promote a user, then log in as that user. To test demotion, log in as a second admin in a private browser window, demote that admin from your main window, and notice that they can still reach `/employees` until they log out and back in.
+To test promotion, promote one of the mechanics, then log in as that mechanic. To test demotion, log in as Bianca Bellini, the second seeded admin, in a private browser window, demote that admin from your main window, and notice that they can still reach `/employees` until they log out and back in.
 
 This is a real tradeoff in role-based access control. Checking roles from the cookie means the API doesn't have to query the database on every request, but it also means role changes are delayed. Applications that need changes to take effect immediately (for example, to lock out a fired employee) have to add extra checks against the database, which is beyond the scope of this course.
 
